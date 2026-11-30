@@ -667,11 +667,13 @@ export const articles: Article[] = [
     publishedAt: "2026-09-21",
     author: "Jerome Sterling",
     heroImage: cloudinaryUrl(
-      "https://res.cloudinary.com/dzlmoyomq/image/upload/v1770228255/construction_model_point_cloud_zjshmk.webp",
+      "https://res.cloudinary.com/dzlmoyomq/image/upload/v1790270345/interiorscan_nu3jqu.png",
       1600
     ),
-    heroAlt: "Point cloud used as a spatial record of a documented site",
-    heroCaption: "A coordinated capture can preserve site geometry for later review.",
+    heroAlt:
+      "Cutaway view of an industrial interior reality capture showing tanks, structural framing, equipment, and a floor-plan inset with location markers.",
+    heroCaption:
+      "A cutaway interior model can keep equipment, structure, and marked locations in one reviewable record.",
     readingTime: "9 min read",
     relatedSlugs: [
       "drone-mapping-forensic-site-investigations",

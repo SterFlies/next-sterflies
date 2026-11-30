@@ -43,11 +43,10 @@ export default function Page() {
       <p>
         It is not a legal certification, a survey stamp, or an investigation method. The word
         “forensic” here describes the documentation objective—preserving conditions for later
-        review—not a finding about cause or responsibility. That distinction is developed in{" "}
+        review—not a finding about cause or responsibility.         That distinction is developed in{" "}
         <Link href="/blog/what-is-forensic-site-documentation">
           what forensic site documentation is
-        </Link>
-        .
+        </Link>.
       </p>
 
       <h2>Why incident scenes are difficult to reconstruct later</h2>
@@ -69,15 +68,14 @@ export default function Page() {
         That timing problem is the subject of{" "}
         <Link href="/blog/why-site-conditions-should-be-documented-before-they-are-altered-blog">
           why site conditions should be documented before they are altered
-        </Link>
-        .
+        </Link>.
       </p>
 
       <h2>What aerial capture can preserve</h2>
       <ArticleFigure
-        src="https://res.cloudinary.com/dzlmoyomq/image/upload/v1754424448/TOPO_DEMO_transparent_mosaic_group1_yeqeyn.png"
-        alt="Orthomosaic map showing overall site geometry and surrounding context"
-        caption="An orthomosaic can preserve overall site geometry, access routes, and surrounding conditions."
+        src="https://res.cloudinary.com/dzlmoyomq/image/upload/v1790352335/5th_o77jjb.png"
+        alt="Aerial 3D model of an excavation site showing a trench, access road, excavator, spoil pile, and labeled site features beside a reference photograph."
+        caption="An aerial model can preserve trench geometry, access, equipment, and surrounding site features in one view. The labels identify what is visible in the model."
       />
       <p>
         Aerial photogrammetry can document a site from above when the capture is planned for
@@ -93,15 +91,14 @@ export default function Page() {
         is covered in{" "}
         <Link href="/blog/drone-mapping-forensic-site-investigations">
           how drone mapping can support forensic site investigations
-        </Link>
-        .
+        </Link>.
       </p>
 
       <h2>What ground-based reality capture can preserve</h2>
       <ArticleFigure
-        src="https://res.cloudinary.com/dzlmoyomq/image/upload/v1768153123/indoor-mapping-pix4d-pix4dmapper-spherical-camera-360_puyy1y.jpg"
-        alt="Interior reality capture showing room relationships and floor-level context"
-        caption="Interior capture can preserve room relationships, corridors, and floor-level work areas."
+        src="https://res.cloudinary.com/dzlmoyomq/image/upload/v1795212437/Industrial_Plant_Virtual_Tour-2_gbgref.png"
+        alt="Navigable reality capture of an industrial interior showing tanks, piping, platforms, and measurement controls."
+        caption="A ground-based walkthrough can preserve equipment, platforms, and surrounding work areas that are not visible from above."
       />
       <p>
         Ground-based reality capture documents interiors and close-range conditions that aerial
@@ -128,9 +125,9 @@ export default function Page() {
         The combination is documentation, not an accident reconstruction.
       </p>
       <ArticleFigure
-        src="https://res.cloudinary.com/dzlmoyomq/image/upload/v1770228255/construction_model_point_cloud_zjshmk.webp"
-        alt="Point cloud showing spatial relationships across a documented site"
-        caption="A point cloud or 3D model can keep exterior and interior features in a shared spatial frame when the capture is scoped for that output."
+        src="https://res.cloudinary.com/dzlmoyomq/image/upload/v1790351462/3rdimage_wu480d.png"
+        alt="Overhead view of an excavation with two ground photographs of the trench and nearby equipment, marked to the same locations."
+        caption="Overhead coverage and ground photographs of the same excavation can be reviewed together. The numbered markers tie each close-range photograph to a location in the overhead view."
       />
 
       <h2>Common deliverables</h2>
@@ -152,8 +149,7 @@ export default function Page() {
         Service options are described under{" "}
         <Link href="/services/forensic-site-documentation">
           forensic mapping and site documentation
-        </Link>
-        .
+        </Link>.
       </p>
 
       <h2>Measurement and accuracy</h2>
@@ -178,9 +174,9 @@ export default function Page() {
 
       <h2>Thermal documentation where relevant</h2>
       <ArticleFigure
-        src="https://res.cloudinary.com/dzlmoyomq/image/upload/v1769104187/FLIR0101_vq7irp.jpg"
-        alt="Radiometric thermal image used as supporting location context"
-        caption="Thermal imagery records apparent temperature differences. It does not diagnose a condition."
+        src="https://res.cloudinary.com/dzlmoyomq/image/upload/v1795194331/Screenshot_2026-11-20_110259_rmfpqi.png"
+        alt="Infrared image of an electrical panel showing warmer connections and a temperature annotation."
+        caption="Thermal imagery can record apparent temperature differences on equipment surfaces. A temperature annotation does not diagnose a fault."
       />
       <p>
         In some industrial or property-loss workflows, thermal imagery can be a supporting layer
@@ -208,8 +204,7 @@ export default function Page() {
         and{" "}
         <Link href="/blog/chain-of-custody-digital-site-documentation-litigation">
           chain of custody for digital site documentation
-        </Link>
-        .
+        </Link>.
       </p>
 
       <h2>A practical workflow</h2>
@@ -243,8 +238,7 @@ export default function Page() {
         expert review. SterFlies does not perform those conclusions.{" "}
         <Link href="/blog/why-expert-witnesses-need-more-than-photos-to-analyze-a-site">
           Expert witnesses still need more than photographs
-        </Link>
-        . Interior existing-conditions work is shown in the{" "}
+        </Link>. Interior existing-conditions work is shown in the{" "}
         <Link href="/projects/iaq-mold-documentation">IAQ and mold documentation project</Link>.
       </p>
       <ArticleCallout>
