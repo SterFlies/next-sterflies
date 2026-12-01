@@ -25,6 +25,10 @@ const indexImages: Record<string, { src: string; alt: string }> = {
     ),
     alt: "Annotated interior documentation of visible site conditions",
   },
+  thermal101_blog: {
+    src: "/ThermalThumb-card.webp",
+    alt: "Thermal documentation of a photovoltaic array",
+  },
 }
 
 function categorySlug(category: ArticleCategory) {
@@ -87,10 +91,11 @@ export default function BlogArchive() {
   const pageParam = Number.parseInt(searchParams.get("page") ?? "1", 10)
   const category = categoryBySlug.get(categoryParam)
   const [qInput, setQInput] = useState(qParam)
-
-  useEffect(() => {
+  const [syncedQuery, setSyncedQuery] = useState(qParam)
+  if (qParam !== syncedQuery) {
+    setSyncedQuery(qParam)
     setQInput(qParam)
-  }, [qParam])
+  }
 
   useEffect(() => {
     if (qInput.trim() === qParam.trim()) return

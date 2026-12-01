@@ -55,6 +55,7 @@ export default function ArticleLayout({
                 width={1600}
                 height={1000}
                 priority
+                sizes="(min-width: 1024px) 896px, 100vw"
                 className="h-auto w-full object-cover"
               />
             )}

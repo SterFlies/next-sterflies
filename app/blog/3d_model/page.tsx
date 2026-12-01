@@ -30,7 +30,7 @@ export default function Page() {
       </p>
 
       <figure className="article-figure">
-        <div className="my-8 h-[min(32rem,70vh)] w-full border border-[var(--color-line)] bg-[var(--color-surface)]">
+        <div className="relative my-8 h-[min(32rem,70vh)] w-full overflow-hidden border border-[var(--color-line)] bg-[var(--color-surface)]">
           <ThreeDViewer src="/Untitled-draco.glb" />
         </div>
         <figcaption className="article-caption">

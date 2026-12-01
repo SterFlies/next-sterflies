@@ -6,7 +6,7 @@ const credentials = [
   {
     title: "FAA Part 107",
     text: "Commercial aerial operations are conducted under an FAA Part 107 remote pilot certificate.",
-    image: { src: "/Part 107.png", alt: "" },
+    image: { src: "/part-107.webp", alt: "" },
   },
   {
     title: "OSHA 10",
@@ -36,7 +36,14 @@ export default function Credentials() {
             <li key={item.title} className="bg-[var(--color-surface)] px-5 py-5">
               <div className="flex items-center gap-3">
                 {item.image ? (
-                  <Image src={item.image.src} alt={item.image.alt} width={32} height={32} className="h-8 w-8 object-contain" />
+                  <Image
+                    src={item.image.src}
+                    alt={item.image.alt}
+                    width={32}
+                    height={32}
+                    sizes="32px"
+                    className="h-8 w-8 object-contain"
+                  />
                 ) : null}
                 <h3 className="text-sm font-semibold">{item.title}</h3>
               </div>

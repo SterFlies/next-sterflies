@@ -51,7 +51,7 @@ const primary = [
       "Supporting files",
     ],
     image: {
-      src: "/3DThumbnail.png",
+      src: "/3DThumbnail.webp",
       alt: "3D reconstruction of a structure under construction",
     },
   },
@@ -119,7 +119,7 @@ const primary = [
       "Supporting files as scoped",
     ],
     image: {
-      src: "/ThermalThumb.png",
+      src: "/ThermalThumb.webp",
       alt: "Thermal documentation of a photovoltaic array",
     },
   },
@@ -131,7 +131,7 @@ export default function ServicesPage() {
       <ServiceHero
         eyebrow="Services"
         title="Forensic Mapping, Reality Capture & Technical Site Documentation"
-        description="SterFlies documents physical site conditions using aerial, terrestrial, thermal, and photogrammetric capture methods selected according to the site, project objective, and required deliverables."
+        description="SterFlies documents physical site conditions with aerial, terrestrial, thermal, and photogrammetric methods. The method follows the site, the objective, and the deliverables required."
         primary={{ href: "/contact", label: "Discuss a Project" }}
         secondary={{ href: "/projects", label: "View Projects" }}
       />
@@ -155,6 +155,7 @@ export default function ServicesPage() {
                     alt={service.image.alt}
                     width={900}
                     height={600}
+                    sizes="(min-width: 1024px) 42vw, 100vw"
                     className="aspect-[16/10] w-full object-cover"
                   />
                 </div>

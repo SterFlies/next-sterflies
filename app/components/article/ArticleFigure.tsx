@@ -1,5 +1,5 @@
 import Image from "next/image"
-import { cloudinaryUrl } from "@/app/config/site"
+import ReducedMotionVideo from "@/app/components/media/ReducedMotionVideo"
 
 export default function ArticleFigure({
   src,
@@ -8,6 +8,10 @@ export default function ArticleFigure({
   credit,
   priority = false,
   video = false,
+  loop = false,
+  poster,
+  width = 1400,
+  height = 900,
 }: {
   src: string
   alt: string
@@ -15,27 +19,35 @@ export default function ArticleFigure({
   credit?: string
   priority?: boolean
   video?: boolean
+  loop?: boolean
+  poster?: string
+  width?: number
+  height?: number
 }) {
-  const imageSrc = src.startsWith("https://res.cloudinary.com/") ? cloudinaryUrl(src, 1400) : src
-
   return (
     <figure className="article-figure">
-      {video ? (
+      {video && loop ? (
+        <ReducedMotionVideo src={src} poster={poster} label={alt} width={width} height={height} />
+      ) : video ? (
         <video
           src={src}
           controls
           preload="metadata"
           playsInline
-          className="w-full bg-[var(--color-surface)]"
+          poster={poster}
+          width={poster ? width : undefined}
+          height={poster ? height : undefined}
+          className="h-auto w-full bg-[var(--color-surface)]"
           aria-label={alt}
         />
       ) : (
         <Image
-          src={imageSrc}
+          src={src}
           alt={alt}
-          width={1400}
-          height={900}
+          width={width}
+          height={height}
           priority={priority}
+          sizes="(min-width: 1024px) 896px, 100vw"
           className="h-auto w-full object-cover"
         />
       )}

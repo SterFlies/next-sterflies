@@ -13,7 +13,7 @@ import { pageMetadata, siteConfig } from "@/app/config/site"
 export const metadata = pageMetadata({
   title: "Forensic Mapping & Reality Capture | SterFlies",
   description:
-    "SterFlies provides forensic mapping, reality capture, photogrammetry, thermal documentation, and technical field documentation of physical sites for investigations, construction, and industrial work.",
+    "Forensic mapping, reality capture, and technical site documentation for investigations and industrial work. Based in San Antonio, Texas.",
   path: "/",
 })
 

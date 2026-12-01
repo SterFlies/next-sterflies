@@ -15,7 +15,7 @@ import { cloudinaryUrl, pageMetadata } from "@/app/config/site"
 export const metadata = pageMetadata({
   title: "Thermal Documentation | SterFlies",
   description:
-    "Temperature-pattern documentation used to support inspection and technical review of solar PV, electrical systems, building envelope, and industrial assets.",
+    "Thermal documentation of apparent temperature patterns for solar PV, electrical equipment, building envelopes, and industrial assets.",
   path: "/thermal/Applications",
 })
 
@@ -50,7 +50,7 @@ const applications = [
   {
     title: "Industrial assets",
     text: "Document accessible industrial equipment and process areas where temperature variation is relevant to inspection workflows.",
-    image: "/ThermalThumb.png",
+    image: "/ThermalThumb.webp",
     alt: "Thermal documentation of industrial photovoltaic arrays",
   },
   {
@@ -76,7 +76,7 @@ export default function ThermalDocumentationPage() {
         primary={{ href: "/contact", label: "Discuss a Project" }}
         secondary={{ href: "/thermal/case-studies", label: "View Case Studies" }}
         image={{
-          src: "/ThermalThumb.png",
+          src: "/ThermalThumb.webp",
           alt: "Thermal documentation of a photovoltaic array",
           priority: true,
         }}
@@ -179,7 +179,7 @@ export default function ThermalDocumentationPage() {
             title="Solar PV Thermal Documentation"
             href="/projects/pv-farm-hotspots"
             image={{
-              src: "/ThermalThumb.png",
+              src: "/ThermalThumb.webp",
               alt: "Thermal documentation of a photovoltaic array",
             }}
             documented="RGB and thermal documentation of a photovoltaic array."

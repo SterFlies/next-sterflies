@@ -114,7 +114,7 @@ export default function ThermalMethodPage() {
           </div>
           <figure className="overflow-hidden rounded-[6px] border border-[var(--color-line)]">
             <Image
-              src="/ThermalThumb.png"
+              src="/ThermalThumb.webp"
               alt="Thermal documentation of a photovoltaic array"
               width={900}
               height={600}

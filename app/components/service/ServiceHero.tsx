@@ -69,6 +69,7 @@ export default function ServiceHero({
               width={1400}
               height={900}
               priority={image.priority}
+              sizes="(min-width: 1024px) 640px, 100vw"
               className={`aspect-[16/10] w-full object-cover ${image.object ?? ""}`}
             />
           </figure>

@@ -74,7 +74,7 @@ export default function Page() {
 
       <h2>How a photogrammetric point cloud is created</h2>
       <ArticleFigure
-        src="/pointclouds-camerapoints.png"
+        src="/pointclouds-camerapoints.webp"
         alt="Camera positions shown over a photogrammetric point cloud of a mapped site"
         caption="Camera positions over a reconstructed cloud. The points exist where overlapping photographs could be matched."
       />
@@ -127,7 +127,7 @@ export default function Page() {
 
       <h2>Point clouds, meshes, and orthomosaics</h2>
       <ArticleFigure
-        src="/3DThumbnail.png"
+        src="/3DThumbnail.webp"
         alt="Textured 3D mesh reconstructed from site photographs"
         caption="A mesh connects points into a surface and can be textured for viewing. It is a derived model, not the cloud itself."
       />

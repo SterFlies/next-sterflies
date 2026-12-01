@@ -51,10 +51,10 @@ export const articles: Article[] = [
       "Mapping Chemical Exposure Locations: Using 3D Reality Capture to Examine Distances and Work Areas",
     seoTitle: "Mapping Chemical Exposure Locations With 3D Reality Capture | SterFlies",
     description:
-      "Learn how 3D scanning helps investigators examine worker locations, equipment distances, and industrial site conditions during chemical exposure investigations.",
+      "How 3D reality capture helps investigators examine worker positions, equipment distances, and site layout during chemical exposure work.",
     ogTitle: "Mapping Chemical Exposure Locations With 3D Reality Capture",
     ogDescription:
-      "Learn how 3D scanning helps investigators examine worker locations, equipment distances, and industrial site conditions during chemical exposure investigations.",
+      "How 3D reality capture helps investigators examine worker positions, equipment distances, and site layout during chemical exposure work.",
     subtitle:
       "How a spatial record can clarify where someone worked, what equipment surrounded them, and which questions still require industrial hygiene evidence.",
     excerpt:
@@ -86,10 +86,10 @@ export const articles: Article[] = [
       "Thermal Imaging in Industrial Investigations: What Temperature Patterns Can and Cannot Tell Us",
     seoTitle: "Thermal Imaging in Industrial Investigations | SterFlies",
     description:
-      "Learn how thermal imaging supports industrial investigations, including emissivity, reflected temperatures, equipment conditions, and the limits of infrared measurements.",
+      "What thermal imaging can show in an industrial investigation, including emissivity, reflections, and the limits of infrared measurement.",
     ogTitle: "Thermal Imaging in Industrial Investigations",
     ogDescription:
-      "Learn how thermal imaging supports industrial investigations, including emissivity, reflected temperatures, equipment conditions, and the limits of infrared measurements.",
+      "What thermal imaging can show in an industrial investigation, including emissivity, reflections, and the limits of infrared measurement.",
     excerpt:
       "Thermal cameras can reveal temperature patterns that warrant closer examination, but interpreting those images requires an understanding of emissivity, reflections, operating conditions, and measurement limitations.",
     cardExcerpt:
@@ -118,10 +118,10 @@ export const articles: Article[] = [
     title: "Documenting Commercial Property Damage Before Restoration Begins",
     seoTitle: "Commercial Property Damage Documentation | SterFlies",
     description:
-      "Learn how photography and 3D reality capture document commercial property damage before restoration, preserving visible conditions and supporting technical review.",
+      "Photography and 3D reality capture for commercial property damage before restoration, so visible conditions remain available for review.",
     ogTitle: "Commercial Property Damage Documentation",
     ogDescription:
-      "Learn how photography and 3D reality capture document commercial property damage before restoration, preserving visible conditions and supporting technical review.",
+      "Photography and 3D reality capture for commercial property damage before restoration, so visible conditions remain available for review.",
     subtitle:
       "A practical field record for property owners, restoration teams, consultants, and insurance reviewers",
     excerpt:
@@ -152,10 +152,10 @@ export const articles: Article[] = [
     title: "After the Fire: Documenting Industrial Fire and Explosion Scenes in 3D",
     seoTitle: "Industrial Fire and Explosion Scene Documentation | SterFlies",
     description:
-      "Explore how aerial mapping, 3D reality capture, and photography document industrial fire and explosion scenes for forensic investigations and technical review.",
+      "Aerial mapping, 3D reality capture, and photography for industrial fire and explosion scenes used in forensic and technical review.",
     ogTitle: "Industrial Fire and Explosion Scene Documentation",
     ogDescription:
-      "Explore how aerial mapping, 3D reality capture, and photography document industrial fire and explosion scenes for forensic investigations and technical review.",
+      "Aerial mapping, 3D reality capture, and photography for industrial fire and explosion scenes used in forensic and technical review.",
     subtitle:
       "What to capture, when access is restricted, and how spatial records can assist a qualified investigation.",
     excerpt:
@@ -187,10 +187,10 @@ export const articles: Article[] = [
       "Tracking Construction Progress With Drone Mapping: From Site Conditions to Project Records",
     seoTitle: "Construction Progress Tracking With Drone Mapping | SterFlies",
     description:
-      "Learn how recurring drone mapping helps construction teams document site conditions, track grading and earthwork, review progress, and organize project records.",
+      "Recurring drone mapping for construction teams recording site conditions, grading, earthwork, and project progress over time.",
     ogTitle: "Construction Progress Tracking With Drone Mapping",
     ogDescription:
-      "Learn how recurring drone mapping helps construction teams document site conditions, track grading and earthwork, review progress, and organize project records.",
+      "Recurring drone mapping for construction teams recording site conditions, grading, earthwork, and project progress over time.",
     excerpt:
       "Recurring drone mapping provides construction teams with a visual record of changing site conditions, earthwork, access routes, and project progress.",
     cardExcerpt:
@@ -282,10 +282,10 @@ export const articles: Article[] = [
     title: "Documenting Confined Space Incident Scenes: What Reality Capture Can Preserve",
     seoTitle: "Confined Space Incident Documentation and Reality Capture | SterFlies",
     description:
-      "Explore how 3D reality capture can document confined space incident scenes, including access points, internal geometry, equipment locations, and investigative limitations.",
+      "What 3D reality capture can preserve at a confined space incident, including access, internal geometry, and equipment locations.",
     ogTitle: "Confined Space Incident Documentation and Reality Capture",
     ogDescription:
-      "Explore how 3D reality capture can document confined space incident scenes, including access points, internal geometry, equipment locations, and investigative limitations.",
+      "What 3D reality capture can preserve at a confined space incident, including access, internal geometry, and equipment locations.",
     excerpt:
       "Confined space investigations often involve restricted access and complex interior environments. Learn how reality capture can help document physical conditions for technical review.",
     cardExcerpt:
@@ -315,10 +315,10 @@ export const articles: Article[] = [
     seoTitle: "Documenting Industrial Machinery After an Incident | SterFlies",
     subtitle: "What investigators need to see, record, and verify",
     description:
-      "Learn how photography, 3D reality capture, and spatial documentation support industrial machinery investigations involving guarding, controls, and equipment conditions.",
+      "Photography and 3D reality capture for industrial machinery investigations, including guarding, controls, and visible equipment conditions.",
     ogTitle: "Documenting Industrial Machinery After an Incident",
     ogDescription:
-      "Learn how photography, 3D reality capture, and spatial documentation support industrial machinery investigations involving guarding, controls, and equipment conditions.",
+      "Photography and 3D reality capture for industrial machinery investigations, including guarding, controls, and visible equipment conditions.",
     excerpt: "What investigators need to see, record, and verify",
     cardExcerpt:
       "Industrial machinery investigations require careful documentation of equipment, protective features, and surrounding work environments. Learn how technical documentation supports subsequent investigative review.",
@@ -413,10 +413,10 @@ export const articles: Article[] = [
     subtitle:
       "Preserving crane setup, support conditions, work zone geometry, and the larger site before it changes",
     description:
-      "How aerial mapping, 3D reality capture, photography, and measurements can preserve crane setup, work zone geometry, ground conditions, and surrounding site context for later expert review.",
+      "Aerial mapping and 3D reality capture for crane and rigging incidents, including setup, ground support, and work-zone geometry.",
     ogTitle: "Documenting Crane and Rigging Incident Sites with Reality Capture",
     ogDescription:
-      "How aerial mapping, 3D reality capture, photography, and measurements can preserve crane setup, work zone geometry, ground conditions, and surrounding site context for later expert review.",
+      "Aerial mapping and 3D reality capture for crane and rigging incidents, including setup, ground support, and work-zone geometry.",
     excerpt:
       "Preserving crane setup, support conditions, work zone geometry, and the larger site before it changes.",
     cardExcerpt:
@@ -446,10 +446,10 @@ export const articles: Article[] = [
     subtitle:
       "Using site documentation to preserve sampling locations, work conditions, ventilation context, and the physical layout around an exposure assessment",
     description:
-      "How Matterport, thermal imaging, mapped photography, and spatial documentation can preserve sampling locations, work areas, ventilation context, and site conditions for industrial hygiene review.",
+      "How reality capture preserves sampling locations, work areas, ventilation context, and site layout for industrial hygiene review.",
     ogTitle: "How Reality Capture Can Strengthen Industrial Hygiene Field Investigations",
     ogDescription:
-      "How Matterport, thermal imaging, mapped photography, and spatial documentation can preserve sampling locations, work areas, ventilation context, and site conditions for industrial hygiene review.",
+      "How reality capture preserves sampling locations, work areas, ventilation context, and site layout for industrial hygiene review.",
     excerpt:
       "Using site documentation to preserve sampling locations, work conditions, ventilation context, and the physical layout around an exposure assessment.",
     cardExcerpt:
@@ -515,7 +515,7 @@ export const articles: Article[] = [
       "Remote Site Review After Conditions Change: Preserving Spatial Context with Interactive Reality Capture",
     seoTitle: "Remote Site Review with Reality Capture | SterFlies",
     description:
-      "Learn how interactive reality capture preserves spatial context for remote site review after physical conditions change, including interiors, exterior models, annotations, measurements, and professional collaboration.",
+      "How interactive reality capture preserves spatial context for remote review after a site has been cleaned, repaired, or changed.",
     ogTitle: "Remote Site Review After Conditions Change",
     ogDescription:
       "How interactive site documentation can preserve orientation, spatial relationships, annotations, and reviewable context after the original environment changes.",
@@ -549,7 +549,7 @@ export const articles: Article[] = [
     title:
       "Point Clouds for Site Documentation: What They Are, What You Can Measure, and Their Limitations",
     description:
-      "What a photogrammetric point cloud contains, how it differs from a mesh and an orthomosaic, and why any measurement still depends on the capture, the control, and the surfaces the camera could see.",
+      "What a photogrammetric point cloud contains, how it differs from a mesh or an orthomosaic, and what still limits a later measurement.",
     excerpt: "A point cloud samples visible surfaces. It is not a picture, a mesh, or a survey.",
     category: "Reality Capture",
     publishedAt: "2026-09-23",
@@ -603,7 +603,7 @@ export const articles: Article[] = [
     slug: "exterior-photogrammetry-interior-reality-capture",
     title: "Combining Exterior Photogrammetry with Interior Reality Capture",
     description:
-      "Why professional site documentation often needs both an exterior photogrammetric record and an interior walkthrough, and what those datasets still do not share.",
+      "When site documentation needs both exterior photogrammetry and an interior walkthrough, and what those two datasets still do not share.",
     excerpt: "An aerial model and an interior walkthrough preserve different parts of the same site.",
     category: "Reality Capture",
     publishedAt: "2026-09-23",
@@ -631,7 +631,7 @@ export const articles: Article[] = [
     slug: "drone-mapping-forensic-site-investigations",
     title: "How Drone Mapping Can Support Forensic Site Investigations",
     description:
-      "How aerial mapping can preserve site layout, spatial relationships, and surrounding context for a forensic site investigation, and where ground-based documentation is still required.",
+      "How aerial mapping preserves site layout and surrounding context for a forensic investigation, and where ground documentation is still required.",
     excerpt:
       "What a mapped aerial record can preserve for later review, and where ground-based capture is still required.",
     category: "Forensic Documentation",
@@ -725,7 +725,7 @@ export const articles: Article[] = [
     publishedAt: "2026-03-05",
     updatedAt: "2026-09-21",
     author: "Jerome Sterling",
-    heroImage: "/pointclouds-camerapoints.png",
+    heroImage: "/pointclouds-camerapoints.webp",
     heroAlt: "Camera positions over a mapped site record used for spatial review",
     readingTime: "8 min read",
     relatedSlugs: [
@@ -817,7 +817,7 @@ export const articles: Article[] = [
     publishedAt: "2025-07-15",
     updatedAt: "2026-09-21",
     author: "Jerome Sterling",
-    heroImage: "/3DThumbnail.png",
+    heroImage: "/3DThumbnail.webp",
     heroAlt: "Photogrammetric 3D reconstruction of a structure",
     readingTime: "8 min read",
     relatedSlugs: [
@@ -1096,7 +1096,7 @@ export const articles: Article[] = [
     publishedAt: "2025-08-14",
     updatedAt: "2026-09-21",
     author: "Jerome Sterling",
-    heroImage: "/ThermalThumb.png",
+    heroImage: "/ThermalThumb.webp",
     heroAlt: "Thermal documentation of a photovoltaic array",
     readingTime: "7 min read",
     relatedSlugs: [
@@ -1116,7 +1116,7 @@ export const articles: Article[] = [
     publishedAt: "2025-07-27",
     updatedAt: "2026-09-21",
     author: "Jerome Sterling",
-    heroImage: "/stockpile.png",
+    heroImage: "/stockpile.webp",
     heroAlt: "Stockpile documentation used for volumetric context",
     readingTime: "6 min read",
     relatedSlugs: ["monthly-volumetric-reporting_blog", "orthomosaic_blog", "topography_blog"],
@@ -1150,7 +1150,7 @@ export const articles: Article[] = [
     publishedAt: "2025-08-15",
     updatedAt: "2026-09-21",
     author: "Jerome Sterling",
-    heroImage: "/VThumbnail.png",
+    heroImage: "/VThumbnail.webp",
     heroAlt: "Recurring volumetric site documentation",
     readingTime: "6 min read",
     relatedSlugs: ["volumetric_blog", "construction-progress-monitoring-best-practices"],

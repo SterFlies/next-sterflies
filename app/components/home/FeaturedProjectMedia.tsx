@@ -1,9 +1,9 @@
 "use client"
 
 import { useEffect, useRef } from "react"
+import { featuredProjectVideo } from "@/app/config/site"
 
-const SRC =
-  "https://res.cloudinary.com/dzlmoyomq/video/upload/v1770754376/picture-context_qk2ysu.mp4"
+const SRC = featuredProjectVideo
 
 export default function FeaturedProjectMedia() {
   const videoRef = useRef<HTMLVideoElement>(null)
@@ -13,30 +13,47 @@ export default function FeaturedProjectMedia() {
     if (!video) return
 
     video.muted = true
+    video.preload = "none"
     const motion = window.matchMedia("(prefers-reduced-motion: reduce)")
+    let visible = false
 
     const apply = () => {
-      if (motion.matches) {
+      if (!visible) {
         video.pause()
         return
       }
+      if (motion.matches) {
+        video.preload = "metadata"
+        video.pause()
+        return
+      }
+      video.preload = "auto"
       video.play().catch(() => {})
     }
 
-    apply()
+    const observer = new IntersectionObserver(
+      (entries) => {
+        visible = entries.some((entry) => entry.isIntersecting)
+        apply()
+      },
+      { rootMargin: "200px 0px" }
+    )
+    observer.observe(video)
     motion.addEventListener("change", apply)
-    return () => motion.removeEventListener("change", apply)
+    return () => {
+      observer.disconnect()
+      motion.removeEventListener("change", apply)
+    }
   }, [])
 
   return (
     <video
       ref={videoRef}
       className="aspect-[16/10] w-full bg-[#111] object-cover object-[center_62%]"
-      autoPlay
       muted
       loop
       playsInline
-      preload="metadata"
+      preload="none"
       aria-label="Existing-conditions reality capture for the IAQ and mold documentation project"
     >
       <source src={SRC} type="video/mp4" />

@@ -74,9 +74,14 @@ export default function Page() {
           caption="Coordinated capture can turn visual coverage into a navigable record of how features relate in space."
         />
         <ArticleFigure
-          src="https://res.cloudinary.com/dzlmoyomq/image/upload/v1770228740/b47f1f_612e3db647214dfe948d4d5a00f5626e_mv2_xijic8.gif"
-          alt="Reviewer examining a 3D model of a documented site"
+          src="https://res.cloudinary.com/dzlmoyomq/image/upload/f_mp4,vc_h264,q_auto,w_960,c_limit/v1770228740/b47f1f_612e3db647214dfe948d4d5a00f5626e_mv2_xijic8.mp4"
+          poster="https://res.cloudinary.com/dzlmoyomq/image/upload/f_jpg,q_auto,w_960,c_limit,pg_1/v1770228740/b47f1f_612e3db647214dfe948d4d5a00f5626e_mv2_xijic8.jpg"
+          alt="3D model of a documented building and its surrounding site"
           caption="A structured digital record lets later reviewers revisit conditions without returning to the field."
+          video
+          loop
+          width={600}
+          height={453}
         />
       </ArticleFigureRow>
 

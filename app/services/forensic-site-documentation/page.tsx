@@ -10,7 +10,7 @@ import PageCta from "@/app/components/service/PageCta"
 import ContextSidebar from "@/app/components/practice/ContextSidebar"
 import DepthBlock from "@/app/components/practice/DepthBlock"
 import WithRail from "@/app/components/practice/WithRail"
-import { cloudinaryUrl, pageMetadata } from "@/app/config/site"
+import { cloudinaryUrl, iaqShowcaseVideo, pageMetadata } from "@/app/config/site"
 
 export const metadata = pageMetadata({
   title: "Forensic Mapping & Site Documentation | SterFlies",
@@ -19,8 +19,7 @@ export const metadata = pageMetadata({
   path: "/services/forensic-site-documentation",
 })
 
-const IAQ_VIDEO =
-  "https://res.cloudinary.com/dzlmoyomq/video/upload/v1767667626/IAQ_-_DEMO_showcase_qo4nav.mp4"
+const IAQ_VIDEO = iaqShowcaseVideo
 const IAQ_POSTER = cloudinaryUrl(
   "https://res.cloudinary.com/dzlmoyomq/image/upload/v1768335085/Screenshot_2026-01-13_140858_guyvz2.png",
   1400
@@ -41,7 +40,7 @@ export default function ForensicMappingPage() {
         primary={{ href: "/contact", label: "Discuss a Project" }}
         secondary={{ href: "/projects/iaq-mold-documentation", label: "View Relevant Work" }}
         image={{
-          src: "/3D-website-data.png",
+          src: "/3D-website-data.webp",
           alt: "3D reconstruction of documented site conditions with a measurable bounding volume",
           priority: true,
         }}
@@ -237,7 +236,7 @@ export default function ForensicMappingPage() {
 
       <DepthBlock eyebrow="Applications" title="How the record is used">
         <p>
-          Incident and investigation work uses the record to preserve layout, access, and surrounding conditions before a scene is cleared. Construction and industrial work uses it to keep exposed conditions, staging, and site layout available after they are covered or changed. Industrial hygiene and IAQ work uses interior continuity and exterior context so later sampling review can be located in the building, without SterFlies performing the assessment.
+          Incident and investigation work uses the record to preserve layout, access, and surrounding conditions before a scene is cleared. Construction and industrial work uses it to keep exposed conditions, staging, and site layout available after they are covered or changed. Industrial hygiene and IAQ work uses interior continuity and exterior context so a later sampling review can be placed in the building. SterFlies does not perform that assessment.
         </p>
         <p>
           In each case the documentation supports someone else’s professional judgment. Expert, insurance, and facility reviewers can use the spatial record when photographs and notes no longer reconstruct the site. The record does not replace that review.

@@ -71,7 +71,7 @@ export default function SelectedProjects() {
               <article className="grid gap-4 py-6 sm:grid-cols-[9.5rem_minmax(0,1fr)] sm:gap-6 md:grid-cols-[12rem_minmax(0,1fr)_auto] md:items-center">
                 <Link href={`/projects/${project.slug}`} className="block overflow-hidden border border-[var(--color-line)]">
                   <Image
-                    src={project.cover.src}
+                    src={project.cover.thumb ?? project.cover.src}
                     alt={project.cover.alt}
                     width={480}
                     height={320}

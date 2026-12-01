@@ -12,7 +12,17 @@ const nextConfig = {
   output: 'export',
   distDir: 'dist',
   images: {
-    unoptimized: true,
+    loader: 'custom',
+    loaderFile: './cloudinary-loader.js',
+    deviceSizes: [640, 828, 1200, 1600, 1920],
+    imageSizes: [32, 48, 64, 96, 128, 256, 384, 480],
+    remotePatterns: [
+      {
+        protocol: 'https',
+        hostname: 'res.cloudinary.com',
+        pathname: '/dzlmoyomq/**',
+      },
+    ],
   },
 };
  

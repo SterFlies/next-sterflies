@@ -56,7 +56,7 @@ export default function AboutPage() {
               SterFlies documents physical site conditions so later review does not depend on memory, scattered photographs, or a site that has already changed. The work produces spatial and visual records. Qualified professionals interpret those records.
             </p>
             <p>
-              The practice began in drone-based capture. It has evolved into a broader technical documentation workflow that selects aerial, terrestrial, thermal, and photogrammetric methods according to the site, the documentation objective, and the deliverables required.
+              The practice began with drone-based capture. It now selects aerial, terrestrial, thermal, and photogrammetric methods for the site, the documentation objective, and the deliverables required.
             </p>
             <p>
               Hardware, sensors, and software are tools. They are not independent product brands. The service is the record: site context, measurable outputs, and organized files that can support investigation, construction, and industrial review.

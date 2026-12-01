@@ -2,6 +2,7 @@ import Link from "next/link"
 import ArticleCallout from "@/app/components/article/ArticleCallout"
 import ArticleFigure from "@/app/components/article/ArticleFigure"
 import ArticleLayout from "@/app/components/article/ArticleLayout"
+import { iaqShowcasePoster, iaqShowcaseVideo } from "@/app/config/site"
 import { articleMetadata } from "@/app/lib/articles"
 
 export const metadata = articleMetadata("documenting-mold-assessments-and-supporting-safety-decisions")
@@ -103,7 +104,10 @@ export default function Page() {
 
       <h2>Sampling locations are easier to explain when they are preserved</h2>
       <ArticleFigure
-        src="https://res.cloudinary.com/dzlmoyomq/video/upload/v1767667626/IAQ_-_DEMO_showcase_qo4nav.mp4"
+        src={iaqShowcaseVideo}
+        poster={iaqShowcasePoster}
+        width={1280}
+        height={720}
         alt="Navigable interior documentation showing rooms and sampling context"
         caption="A navigable documentation layer can preserve where observations and sampling occurred relative to building systems and spaces."
         video

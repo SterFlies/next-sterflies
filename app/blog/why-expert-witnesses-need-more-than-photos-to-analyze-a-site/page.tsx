@@ -114,8 +114,8 @@ export default function Page() {
           caption="A navigable 3D record can preserve spatial relationships so later reviewers can reorient."
         />
         <ArticleFigure
-          src="https://res.cloudinary.com/dzlmoyomq/image/upload/v1772731752/19be7347-df64-4d29-94c2-940d9465d7ac_bacvhr.png"
-          alt="Orthomosaic map showing consistent scale and site layout"
+          src="https://res.cloudinary.com/dzlmoyomq/image/upload/v1772731752/19be7347-df64-4f29-94c2-940d9465d7ac_bacvhr.png"
+          alt="Interior construction walkthrough with floor scan markers and an inset aerial view of the site"
           caption="Photographs, measurements, and notes are more useful when they can be anchored to a scaled site record."
         />
       </ArticleFigureRow>

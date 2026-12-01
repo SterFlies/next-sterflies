@@ -27,7 +27,7 @@ export default function HomeHero() {
             {siteConfig.description}
           </p>
           <p className="mt-4 max-w-[38rem] text-base leading-relaxed text-[var(--color-muted)]">
-            SterFlies creates structured, reviewable 2D and 3D records of physical sites so conditions can still be examined after the site changes. Aerial, terrestrial, thermal, and photogrammetric methods are selected for the record. Qualified professionals interpret the documentation.
+            SterFlies documents physical sites as structured 2D and 3D records. Those records can still be examined after the site changes. Aerial, ground-based, thermal, and photogrammetric methods are chosen for the record being produced. Photogrammetry builds measurable images and models from overlapping photographs. Qualified professionals interpret the documentation.
           </p>
           <div className="mt-7 flex flex-wrap gap-3">
             <ButtonLink href={siteConfig.cta.href}>{siteConfig.cta.label}</ButtonLink>

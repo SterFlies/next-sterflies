@@ -14,8 +14,8 @@ export default function Page() {
       slug="you-dont-think-you-need-site-documentation-until-the-investigation-starts"
       references={[
         {
-          href: "https://www.osha.gov/accident-investigation",
-          label: "OSHA, Accident Investigation",
+          href: "https://www.osha.gov/incident-investigation",
+          label: "OSHA, Incident Investigation",
         },
         {
           href: "https://www.cdc.gov/niosh/topics/safetyculture/default.html",
@@ -48,7 +48,7 @@ export default function Page() {
       <p>
         The purpose is to describe the questions that arrive after a site has changed, why the
         record is often requested only then, and what later reviewers cannot recover from
-        photographs, notes, and recollection alone. OSHA’s accident-investigation materials, and
+        photographs, notes, and recollection alone. OSHA’s incident-investigation materials, and
         the human-factors writing of Reason and Dekker, are used here as background for why scenes
         and memories both move. They are not a procedure for determining responsibility.
       </p>
@@ -74,7 +74,7 @@ export default function Page() {
       </p>
       <p>
         Those actions are often necessary. They also permanently alter the physical environment
-        later reviewers are trying to understand. OSHA’s accident-investigation guidance emphasizes
+        later reviewers are trying to understand. OSHA’s incident-investigation guidance emphasizes
         documenting conditions as close to the event as possible because the scene evolves.
       </p>
       <p>

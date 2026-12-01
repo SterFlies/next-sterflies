@@ -9,7 +9,7 @@ const featuredArticle = getFeaturedArticle()
 export const metadata = pageMetadata({
   title: "Articles | SterFlies",
   description:
-    "Technical articles on forensic mapping, reality capture, site documentation, photogrammetry, thermal documentation, construction documentation, and spatial data.",
+    "Technical articles on forensic mapping, reality capture, photogrammetry, thermal imaging, and site documentation for professional review.",
   path: "/blog",
   image: {
     url: featuredArticle.heroImage,

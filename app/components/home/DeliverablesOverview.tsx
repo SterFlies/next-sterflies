@@ -25,7 +25,7 @@ const groups = [
     label: "Visual",
     caption: "Existing conditions",
     image: {
-      src: "/3DThumbnail.png",
+      src: "/3DThumbnail.webp",
       alt: "Photogrammetric 3D reconstruction of a structure",
     },
     items: [

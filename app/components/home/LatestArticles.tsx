@@ -66,9 +66,9 @@ export default function LatestArticles() {
                 <Image
                   src={article.heroImage}
                   alt=""
-                  width={320}
-                  height={200}
-                  sizes="120px"
+                  width={800}
+                  height={500}
+                  sizes="(min-width: 640px) 120px, 100vw"
                   className="aspect-[16/10] w-full object-cover sm:aspect-[4/3]"
                 />
                 <span className="min-w-0">

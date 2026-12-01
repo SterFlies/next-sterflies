@@ -41,10 +41,24 @@ export default function CompareSlider({
       style={{ aspectRatio: "3 / 2" }}
     >
       <div className="pointer-events-none absolute inset-0">
-        <Image src={leftSrc} alt={leftLabel} fill sizes="(max-width: 1024px) 100vw, 960px" className="object-cover" />
+        <Image
+          src={leftSrc}
+          alt={leftLabel}
+          width={1440}
+          height={960}
+          sizes="(max-width: 1024px) 100vw, 960px"
+          className="absolute inset-0 h-full w-full object-cover"
+        />
       </div>
       <div className="pointer-events-none absolute inset-0" style={{ clipPath: `inset(0 ${100 - x}% 0 0)` }}>
-        <Image src={rightSrc} alt={rightLabel} fill sizes="(max-width: 1024px) 100vw, 960px" className="object-cover" />
+        <Image
+          src={rightSrc}
+          alt={rightLabel}
+          width={1440}
+          height={960}
+          sizes="(max-width: 1024px) 100vw, 960px"
+          className="absolute inset-0 h-full w-full object-cover"
+        />
       </div>
       <div
         className="absolute inset-0 z-10 cursor-col-resize touch-none select-none"

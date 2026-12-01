@@ -43,7 +43,7 @@ export default function ContactPage() {
             <SectionHeader
               eyebrow="Preparation"
               title="Helpful information to include"
-              description="You do not need to know whether the project requires drone mapping, Matterport, thermal imaging, or another method. Start with the documentation objective."
+              description="Start with the documentation objective. The capture method, whether drone mapping, an interior walkthrough, thermal imaging, or another approach, can be selected from that."
             />
             <ul className="mt-8 space-y-3 text-base">
               {intake.map((item) => (

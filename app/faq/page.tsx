@@ -15,7 +15,7 @@ const faqs = [
   {
     question: "What is forensic mapping?",
     answer:
-      "Forensic mapping is coordinated field documentation used to preserve site conditions as visual and spatial records for later professional review. The purpose is to keep layout, context, and measurable relationships available after the site has changed.",
+      "Forensic mapping preserves site conditions as visual and spatial records for later professional review. It keeps layout, context, and measurable relationships available after the site has changed.",
   },
   {
     question: "What is reality capture?",

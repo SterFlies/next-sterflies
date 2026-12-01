@@ -34,10 +34,10 @@ export const siteConfig = {
     honeypot: "b_014a7cec35ea7dc291dca3434_faf43f94da",
   },
   social: [
-    { label: "LinkedIn", href: "https://www.linkedin.com/in/jeromesterling/" },
-    { label: "YouTube", href: "https://youtube.com/@SterFlies" },
-    { label: "Instagram", href: "https://instagram.com/sterflies" },
-    { label: "Facebook", href: "https://facebook.com/SterFlies" },
+    { label: "LinkedIn", href: "https://www.linkedin.com/in/jeromesterling" },
+    { label: "YouTube", href: "https://www.youtube.com/@SterFlies" },
+    { label: "Instagram", href: "https://www.instagram.com/sterflies" },
+    { label: "Facebook", href: "https://www.facebook.com/SterFlies" },
   ],
 } as const
 
@@ -81,6 +81,17 @@ export const serviceMenu = [
     ],
   },
 ] as const
+
+/** Delivery URL only. The stored Cloudinary asset and public ID are unchanged. */
+export const iaqShowcaseVideo =
+  "https://res.cloudinary.com/dzlmoyomq/video/upload/f_mp4,vc_h264,q_auto,c_limit,w_1600/v1767667626/IAQ_-_DEMO_showcase_qo4nav.mp4"
+
+/** Homepage project loop. Delivery URL only; the stored asset and public ID are unchanged. */
+export const featuredProjectVideo =
+  "https://res.cloudinary.com/dzlmoyomq/video/upload/f_mp4,vc_h264,q_auto,c_limit,w_1600/v1770754376/picture-context_qk2ysu.mp4"
+
+export const iaqShowcasePoster =
+  "https://res.cloudinary.com/dzlmoyomq/video/upload/so_0,f_jpg,q_auto,c_limit,w_1280/v1767667626/IAQ_-_DEMO_showcase_qo4nav.jpg"
 
 export function cloudinaryUrl(src: string, width = 1600) {
   if (!src.includes("/image/upload/") || src.includes("/image/upload/f_auto")) {

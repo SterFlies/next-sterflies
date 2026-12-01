@@ -12,7 +12,7 @@ export type Project = {
   category: ProjectCategory
   date?: string
   location?: string
-  cover: { src: string; alt: string }
+  cover: { src: string; alt: string; thumb?: string }
   excerpt: string
   objective: string
   method: string
@@ -72,7 +72,8 @@ export const projects: Project[] = [
     date: "2025-07-20",
     location: "Greater San Antonio, TX",
     cover: {
-      src: "/ThermalThumb.png",
+      src: "/ThermalThumb.webp",
+      thumb: "/ThermalThumb-card.webp",
       alt: "Thermal documentation of a photovoltaic array",
     },
     excerpt:
