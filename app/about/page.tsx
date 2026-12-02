@@ -5,7 +5,7 @@ import PageCta from "@/app/components/service/PageCta"
 import { pageMetadata, siteConfig } from "@/app/config/site"
 
 export const metadata = pageMetadata({
-  title: "About | SterFlies",
+  title: "About SterFlies: Forensic Mapping Specialists",
   description:
     "SterFlies uses aerial and ground-based capture methods to create reviewable spatial records of physical sites and changing conditions.",
   path: "/about",

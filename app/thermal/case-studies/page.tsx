@@ -11,7 +11,7 @@ import WithRail from "@/app/components/practice/WithRail"
 import { cloudinaryUrl, pageMetadata } from "@/app/config/site"
 
 export const metadata = pageMetadata({
-  title: "Thermal Case Studies | SterFlies",
+  title: "Solar PV Thermal Documentation Case Studies | SterFlies",
   description:
     "Field documentation of apparent temperature patterns on a photovoltaic array, paired with RGB context for later professional review.",
   path: "/thermal/case-studies",
@@ -107,8 +107,8 @@ export default function ThermalCaseStudiesPage() {
           <p className="text-xs font-medium uppercase tracking-[0.16em] text-[var(--color-muted)]">
             Case study
           </p>
-          <h1 className="mt-3 max-w-[18ch] text-[2rem] font-semibold leading-[1.12] tracking-tight md:text-[2.5rem]">
-            Solar PV Thermal Documentation
+          <h1 className="mt-3 max-w-[16rem] text-[2rem] font-semibold leading-[1.12] tracking-tight md:max-w-[22rem] md:text-[2.5rem]">
+            Solar PV Thermal Documentation Case Studies
           </h1>
           <p className="mt-4 max-w-[42rem] text-base leading-relaxed text-[var(--color-muted)] md:text-lg">
             RGB and thermal documentation of a rooftop photovoltaic array. Apparent temperature patterns were recorded with location context so a facilities team could review and prioritize follow-up.

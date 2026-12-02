@@ -18,8 +18,8 @@ export default function Page() {
           label: "OSHA, Incident Investigation",
         },
         {
-          href: "https://www.cdc.gov/niosh/topics/safetyculture/default.html",
-          label: "NIOSH, Safety and Health Management Systems",
+          href: "https://www.osha.gov/safety-management",
+          label: "OSHA, Recommended Practices for Safety and Health Programs",
         },
         {
           href: "https://www.iso.org/iso-45001-occupational-health-and-safety.html",

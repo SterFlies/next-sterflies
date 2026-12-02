@@ -49,10 +49,10 @@ export const articles: Article[] = [
     slug: "mapping-chemical-exposure-locations-3d-reality-capture",
     title:
       "Mapping Chemical Exposure Locations: Using 3D Reality Capture to Examine Distances and Work Areas",
-    seoTitle: "Mapping Chemical Exposure Locations With 3D Reality Capture | SterFlies",
+    seoTitle: "3D Mapping of Chemical Exposure Locations | SterFlies",
     description:
       "How 3D reality capture helps investigators examine worker positions, equipment distances, and site layout during chemical exposure work.",
-    ogTitle: "Mapping Chemical Exposure Locations With 3D Reality Capture",
+    ogTitle: "3D Mapping of Chemical Exposure Locations",
     ogDescription:
       "How 3D reality capture helps investigators examine worker positions, equipment distances, and site layout during chemical exposure work.",
     subtitle:
@@ -150,10 +150,10 @@ export const articles: Article[] = [
   {
     slug: "documenting-industrial-fire-explosion-scenes-3d",
     title: "After the Fire: Documenting Industrial Fire and Explosion Scenes in 3D",
-    seoTitle: "Industrial Fire and Explosion Scene Documentation | SterFlies",
+    seoTitle: "Industrial Fire & Explosion Scene Documentation | SterFlies",
     description:
       "Aerial mapping, 3D reality capture, and photography for industrial fire and explosion scenes used in forensic and technical review.",
-    ogTitle: "Industrial Fire and Explosion Scene Documentation",
+    ogTitle: "Industrial Fire & Explosion Scene Documentation",
     ogDescription:
       "Aerial mapping, 3D reality capture, and photography for industrial fire and explosion scenes used in forensic and technical review.",
     subtitle:
@@ -185,10 +185,10 @@ export const articles: Article[] = [
     slug: "tracking-construction-progress-with-drone-mapping",
     title:
       "Tracking Construction Progress With Drone Mapping: From Site Conditions to Project Records",
-    seoTitle: "Construction Progress Tracking With Drone Mapping | SterFlies",
+    seoTitle: "Construction Progress Mapping With Drones | SterFlies",
     description:
       "Recurring drone mapping for construction teams recording site conditions, grading, earthwork, and project progress over time.",
-    ogTitle: "Construction Progress Tracking With Drone Mapping",
+    ogTitle: "Construction Progress Mapping With Drones",
     ogDescription:
       "Recurring drone mapping for construction teams recording site conditions, grading, earthwork, and project progress over time.",
     excerpt:
@@ -217,10 +217,10 @@ export const articles: Article[] = [
   {
     slug: "planning-3d-scan-avoid-missing-site-details",
     title: "Planning a 3D Scan: How to Avoid Missing Critical Site Details",
-    seoTitle: "Planning a 3D Scan for Complete Site Documentation | SterFlies",
+    seoTitle: "Planning a 3D Scan for Site Documentation | SterFlies",
     description:
       "Learn how to plan 3D scanning assignments, reduce missing geometry, position cameras around equipment, and verify scan coverage before leaving a site.",
-    ogTitle: "Planning a 3D Scan for Complete Site Documentation",
+    ogTitle: "Planning a 3D Scan for Site Documentation",
     ogDescription:
       "Learn how to plan 3D scanning assignments, reduce missing geometry, position cameras around equipment, and verify scan coverage before leaving a site.",
     excerpt:
@@ -280,10 +280,10 @@ export const articles: Article[] = [
   {
     slug: "documenting-confined-space-incident-scenes",
     title: "Documenting Confined Space Incident Scenes: What Reality Capture Can Preserve",
-    seoTitle: "Confined Space Incident Documentation and Reality Capture | SterFlies",
+    seoTitle: "Confined Space Incident Documentation | SterFlies",
     description:
       "What 3D reality capture can preserve at a confined space incident, including access, internal geometry, and equipment locations.",
-    ogTitle: "Confined Space Incident Documentation and Reality Capture",
+    ogTitle: "Confined Space Incident Documentation",
     ogDescription:
       "What 3D reality capture can preserve at a confined space incident, including access, internal geometry, and equipment locations.",
     excerpt:
@@ -312,11 +312,11 @@ export const articles: Article[] = [
   {
     slug: "documenting-industrial-machinery-after-workplace-incident",
     title: "Documenting Industrial Machinery After a Workplace Incident",
-    seoTitle: "Documenting Industrial Machinery After an Incident | SterFlies",
+    seoTitle: "Industrial Machinery Incident Documentation | SterFlies",
     subtitle: "What investigators need to see, record, and verify",
     description:
       "Photography and 3D reality capture for industrial machinery investigations, including guarding, controls, and visible equipment conditions.",
-    ogTitle: "Documenting Industrial Machinery After an Incident",
+    ogTitle: "Industrial Machinery Incident Documentation",
     ogDescription:
       "Photography and 3D reality capture for industrial machinery investigations, including guarding, controls, and visible equipment conditions.",
     excerpt: "What investigators need to see, record, and verify",
@@ -376,12 +376,12 @@ export const articles: Article[] = [
   {
     slug: "matterport-3d-scanning-safety-investigations",
     title: "Matterport and 3D Scanning in Safety Investigations",
-    seoTitle: "Matterport and 3D Scanning in Safety Investigations | SterFlies",
+    seoTitle: "Matterport 3D Scanning for Safety Investigations | SterFlies",
     subtitle:
       "How spatial capture preserves existing conditions, supports technical review, and helps investigative teams understand complex work sites",
     description:
       "How spatial capture preserves existing conditions, supports technical review, and helps investigative teams understand complex work sites.",
-    ogTitle: "Matterport and 3D Scanning in Safety Investigations",
+    ogTitle: "Matterport 3D Scanning for Safety Investigations",
     ogDescription:
       "How spatial capture preserves existing conditions, supports technical review, and helps investigative teams understand complex work sites.",
     excerpt:
@@ -442,12 +442,12 @@ export const articles: Article[] = [
   {
     slug: "reality-capture-industrial-hygiene-field-investigations",
     title: "How Reality Capture Can Strengthen Industrial Hygiene Field Investigations",
-    seoTitle: "Reality Capture for Industrial Hygiene Field Investigations | SterFlies",
+    seoTitle: "Reality Capture for Industrial Hygiene | SterFlies",
     subtitle:
       "Using site documentation to preserve sampling locations, work conditions, ventilation context, and the physical layout around an exposure assessment",
     description:
       "How reality capture preserves sampling locations, work areas, ventilation context, and site layout for industrial hygiene review.",
-    ogTitle: "How Reality Capture Can Strengthen Industrial Hygiene Field Investigations",
+    ogTitle: "Reality Capture for Industrial Hygiene",
     ogDescription:
       "How reality capture preserves sampling locations, work areas, ventilation context, and site layout for industrial hygiene review.",
     excerpt:
@@ -548,6 +548,7 @@ export const articles: Article[] = [
     slug: "point-clouds-site-documentation",
     title:
       "Point Clouds for Site Documentation: What They Are, What You Can Measure, and Their Limitations",
+    seoTitle: "Point Clouds: Measurements & Limitations | SterFlies",
     description:
       "What a photogrammetric point cloud contains, how it differs from a mesh or an orthomosaic, and what still limits a later measurement.",
     excerpt: "A point cloud samples visible surfaces. It is not a picture, a mesh, or a survey.",
@@ -577,6 +578,7 @@ export const articles: Article[] = [
   {
     slug: "rtk-ground-control-checkpoints-drone-mapping",
     title: "RTK, Ground Control, and Checkpoints: What They Actually Mean for Drone Mapping Accuracy",
+    seoTitle: "RTK, Ground Control & Checkpoints | SterFlies",
     description:
       "Why mapping accuracy is not one number, what RTK and ground control do, and why a checkpoint is a test rather than a guarantee.",
     excerpt: "RTK, control, and checkpoints answer different questions. None of them is a universal accuracy.",
@@ -602,6 +604,7 @@ export const articles: Article[] = [
   {
     slug: "exterior-photogrammetry-interior-reality-capture",
     title: "Combining Exterior Photogrammetry with Interior Reality Capture",
+    seoTitle: "Exterior Photogrammetry & Interior Capture | SterFlies",
     description:
       "When site documentation needs both exterior photogrammetry and an interior walkthrough, and what those two datasets still do not share.",
     excerpt: "An aerial model and an interior walkthrough preserve different parts of the same site.",
@@ -630,6 +633,7 @@ export const articles: Article[] = [
   {
     slug: "drone-mapping-forensic-site-investigations",
     title: "How Drone Mapping Can Support Forensic Site Investigations",
+    seoTitle: "Drone Mapping for Forensic Investigations | SterFlies",
     description:
       "How aerial mapping preserves site layout and surrounding context for a forensic investigation, and where ground documentation is still required.",
     excerpt:
@@ -717,6 +721,7 @@ export const articles: Article[] = [
   {
     slug: "why-expert-witnesses-need-more-than-photos-to-analyze-a-site",
     title: "Why Expert Witnesses Need More Than Photographs to Analyze a Site",
+    seoTitle: "3D Site Documentation for Expert Witnesses | SterFlies",
     description:
       "Expert review depends on orientation, scale, and spatial relationships that isolated photographs often cannot reconstruct.",
     excerpt:
@@ -739,6 +744,7 @@ export const articles: Article[] = [
   {
     slug: "why-existing-conditions-documentation-is-critical-for-ih-investigations",
     title: "Why Existing Conditions Documentation Is Critical for IH Investigations",
+    seoTitle: "Existing Conditions in Industrial Hygiene | SterFlies",
     description:
       "Existing-conditions documentation preserves site context for industrial hygiene and environmental investigations without replacing professional judgment.",
     excerpt:
@@ -764,6 +770,7 @@ export const articles: Article[] = [
   {
     slug: "documenting-mold-assessments-and-supporting-safety-decisions",
     title: "Documenting Mold Assessments and Supporting Safety Decisions",
+    seoTitle: "3D Documentation for Mold Assessments | SterFlies",
     description:
       "How interior and exterior documentation can preserve moisture and sampling context for mold assessments without performing the assessment itself.",
     excerpt:
@@ -831,6 +838,7 @@ export const articles: Article[] = [
   {
     slug: "why-site-conditions-should-be-documented-before-they-are-altered-blog",
     title: "Why Site Conditions Should Be Documented Before They Are Altered",
+    seoTitle: "Documenting Site Conditions Before They Change | SterFlies",
     description:
       "Why existing conditions should be preserved before repairs, demolition, or construction change the site.",
     excerpt: "Document conditions while they still exist, before repairs or remediation change the site.",
@@ -855,6 +863,7 @@ export const articles: Article[] = [
   {
     slug: "you-dont-think-you-need-site-documentation-until-the-investigation-starts",
     title: "You Don’t Think You Need Site Documentation Until the Investigation Starts",
+    seoTitle: "Site Documentation Before an Investigation | SterFlies",
     description:
       "Why documentation is often requested only after the original site conditions are gone.",
     excerpt: "The investigation often starts after the original site conditions are already gone.",
@@ -879,6 +888,7 @@ export const articles: Article[] = [
   {
     slug: "safety-investigations-fail-more-often-from-missing-context-than-missing-data",
     title: "Safety Investigations Fail More Often From Missing Context Than Missing Data",
+    seoTitle: "Missing Spatial Context in Safety Investigations | SterFlies",
     description:
       "Why spatial context can matter as much as individual measurements in safety investigations.",
     excerpt: "Spatial relationships and environment can matter more than additional isolated measurements.",
@@ -903,6 +913,7 @@ export const articles: Article[] = [
   {
     slug: "why-photos-notes-and-memory-are-the-weakest-parts-of-a-safety-investigation",
     title: "Why Photos, Notes, and Memory Are the Weakest Parts of a Safety Investigation",
+    seoTitle: "Limits of Photos, Notes, and Memory | SterFlies",
     description:
       "Why traditional field notes and photographs become fragile after a site changes.",
     excerpt: "Isolated photographs, notes, and recall become harder to use after a site changes.",
@@ -927,6 +938,7 @@ export const articles: Article[] = [
   {
     slug: "documenting-site-conditions-for-construction-defect-litigation",
     title: "Why Documenting Site Conditions Is Critical for Construction Defect Litigation",
+    seoTitle: "Construction Defect Litigation Records | SterFlies",
     description:
       "How spatial documentation can preserve construction conditions for later professional review.",
     excerpt: "Preserving visible construction conditions, spatial relationships, and timing for later professional review.",
@@ -1019,6 +1031,7 @@ export const articles: Article[] = [
   {
     slug: "rebuilding-reality-defensible-digital-site-environments",
     title: "Rebuilding Reality: Creating Reviewable Digital Site Records",
+    seoTitle: "Creating Reviewable Digital Site Records | SterFlies",
     description:
       "How coordinated exterior and interior capture can produce a navigable digital record of a physical site.",
     excerpt: "Turning field capture into a reviewable digital site record, not a legal guarantee.",
@@ -1043,6 +1056,7 @@ export const articles: Article[] = [
   {
     slug: "thermal-reporting-standards-iec-62446-3",
     title: "Thermal Reporting Standards in Solar PV Inspections",
+    seoTitle: "Solar PV Thermal Reporting: IEC 62446-3 | SterFlies",
     description:
       "What IEC 62446-3 covers for photovoltaic thermal inspection reporting, and why that scope is PV-specific.",
     excerpt: "What IEC 62446-3 covers for photovoltaic thermal reporting, and where that scope ends.",
@@ -1089,6 +1103,7 @@ export const articles: Article[] = [
   {
     slug: "thermal101_blog",
     title: "Thermal Imaging for Technical Documentation: What It Shows and What It Does Not",
+    seoTitle: "Thermal Imaging for Technical Documentation | SterFlies",
     description:
       "How thermal imaging records apparent temperature patterns, and why RGB context and qualified review still matter.",
     excerpt: "Apparent temperature patterns are documentation, not a diagnosis.",

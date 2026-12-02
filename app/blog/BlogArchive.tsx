@@ -14,6 +14,7 @@ import {
   getListedArticles,
 } from "@/app/lib/articles"
 import { cloudinaryUrl } from "@/app/config/site"
+import { blogIntro } from "@/app/blog/blogIntro"
 
 const PAGE_SIZE = 9
 
@@ -161,10 +162,7 @@ export default function BlogArchive() {
       <section className="border-b border-[var(--color-line)]">
         <SiteContainer className="py-8 md:py-10">
           <h1 className="text-[2rem] font-semibold leading-tight tracking-tight md:text-[2.35rem]">Articles</h1>
-          <p className="mt-3 max-w-[44rem] text-base leading-relaxed text-[var(--color-muted)]">
-            Technical articles on forensic mapping, reality capture, site documentation, photogrammetry,
-            thermal documentation, construction documentation, and spatial data.
-          </p>
+          <p className="mt-3 max-w-[44rem] text-base leading-relaxed text-[var(--color-muted)]">{blogIntro}</p>
 
           <form
             className="mt-6 max-w-[28rem]"

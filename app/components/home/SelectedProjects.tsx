@@ -26,7 +26,11 @@ export default function SelectedProjects() {
         </div>
 
         <article className="mt-10 grid gap-6 border-t border-[var(--color-ink)] pt-8 lg:grid-cols-[minmax(0,1.2fr)_minmax(0,0.8fr)] lg:gap-10">
-          <Link href={`/projects/${featured.slug}`} className="block overflow-hidden border border-[var(--color-line)] bg-[#111]">
+          <Link
+            href={`/projects/${featured.slug}`}
+            aria-label={`View ${featured.title}`}
+            className="block overflow-hidden border border-[var(--color-line)] bg-[#111]"
+          >
             <FeaturedProjectMedia />
           </Link>
           <div>

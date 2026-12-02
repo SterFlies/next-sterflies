@@ -8,9 +8,9 @@ export const metadata = articleMetadata("point-clouds-site-documentation")
 
 const references = [
   {
-    href: "https://old.asprs.org/archives/asprs-approves-edition-2-version-2-of-the-asprs-positional-accuracy-standards-for-digital-geospatial-data-2024.html",
+    href: "https://community.asprs.org/ecpc/discussion/july-17th-asprs-mentors-podcast-guest-dr-qassim-abdullah-special-topic-asprs-positional-accuracy-standards-for-digital-geospatial-data-2024-edition-2-version-2",
     label:
-      "ASPRS, announcement of the Positional Accuracy Standards for Digital Geospatial Data, Edition 2, Version 2 (2024). The standard is the Society’s reference for reporting positional accuracy of a digital geospatial product. It is not a sensor specification.",
+      "ASPRS adoption notice for the Positional Accuracy Standards for Digital Geospatial Data, Edition 2, Version 2 (2024), reproduced on the Society’s site. The standard is the reference for reporting positional accuracy of a digital geospatial product. It is not a sensor specification.",
   },
   {
     href: "https://pubs.usgs.gov/of/2021/1039/ofr20211039.pdf",

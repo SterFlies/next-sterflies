@@ -4,7 +4,7 @@ import ButtonLink from "@/app/components/ButtonLink"
 import { pageMetadata, siteConfig } from "@/app/config/site"
 
 export const metadata = pageMetadata({
-  title: "Contact | SterFlies",
+  title: "Contact SterFlies: Discuss Your Mapping Project",
   description:
     "Tell us what needs to be documented, where the site is located, and what records or deliverables are needed.",
   path: "/contact",
@@ -31,6 +31,11 @@ export default function ContactPage() {
             title="Discuss a Documentation Project"
             description="Tell us what needs to be documented, where the site is located, and what records or deliverables are needed."
           />
+          <p className="mt-5 max-w-[42rem] text-base leading-relaxed text-[var(--color-muted)]">
+            Suitable inquiries include incident scenes, existing conditions, construction progress, industrial
+            sites, and thermal documentation. {siteConfig.serviceArea} The location, the documentation objective,
+            and any access limits are enough to start. Confidential case files are not needed.
+          </p>
           <div className="mt-7">
             <ButtonLink href={`mailto:${siteConfig.email}`}>Email SterFlies</ButtonLink>
           </div>

@@ -11,7 +11,7 @@ import WithRail from "@/app/components/practice/WithRail"
 import { cloudinaryUrl, pageMetadata } from "@/app/config/site"
 
 export const metadata = pageMetadata({
-  title: "Solar PV Thermal Documentation | SterFlies",
+  title: "Solar PV Farm Thermal Hotspot Documentation | SterFlies",
   description:
     "Paired thermal and RGB documentation of a photovoltaic array, with location context for later professional review.",
   path: "/projects/pv-farm-hotspots",
@@ -37,7 +37,7 @@ export default function PvProjectPage() {
       <ServiceHero
         parent={{ href: "/projects", label: "Projects" }}
         eyebrow="Thermal Documentation"
-        title="Solar PV Thermal Documentation"
+        title="Solar PV Farm Thermal Hotspot Documentation"
         description="Document apparent temperature patterns across a photovoltaic array and preserve corresponding RGB and location context for later review."
         primary={{ href: "/contact", label: "Discuss a Project" }}
         secondary={{ href: "/thermal/Applications", label: "View Thermal Documentation" }}

@@ -9,7 +9,7 @@ import { applications } from "@/app/lib/practice"
 import { cloudinaryUrl, pageMetadata } from "@/app/config/site"
 
 export const metadata = pageMetadata({
-  title: "Services | SterFlies",
+  title: "Forensic Mapping & Reality Capture Services | SterFlies",
   description:
     "Forensic mapping, photogrammetry, reality capture, and thermal documentation for investigations, construction, and industrial work.",
   path: "/services",

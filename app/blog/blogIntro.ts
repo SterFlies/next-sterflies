@@ -1,0 +1,2 @@
+export const blogIntro =
+  "These articles describe how forensic mapping, reality capture, and photogrammetry are used to preserve site conditions for later professional review. The library covers incident investigations, industrial hygiene documentation, thermal imaging, construction records, and the limits of what a spatial record can and cannot show. Each piece is written for investigators, hygienists, attorneys, and project teams who need to understand the documentation before they rely on it."
