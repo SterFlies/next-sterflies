@@ -195,6 +195,9 @@ export default function DroneMappingComparisonArticle() {
         alt="Aerial video of a site recorded by drone. The camera file name encodes 15 September 2025."
         caption="Aerial video, separate from the still photographs. The file name encodes 15 September 2025. Use the player controls to start playback. The clip is not a georeferenced map."
         video
+        loop
+        controls
+        playThreshold={0.5}
         width={1920}
         height={1080}
       />

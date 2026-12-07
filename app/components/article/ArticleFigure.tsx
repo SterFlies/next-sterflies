@@ -9,6 +9,8 @@ export default function ArticleFigure({
   priority = false,
   video = false,
   loop = false,
+  controls = false,
+  playThreshold,
   poster,
   width = 1400,
   height = 900,
@@ -20,6 +22,8 @@ export default function ArticleFigure({
   priority?: boolean
   video?: boolean
   loop?: boolean
+  controls?: boolean
+  playThreshold?: number
   poster?: string
   width?: number
   height?: number
@@ -27,7 +31,15 @@ export default function ArticleFigure({
   return (
     <figure className="article-figure">
       {video && loop ? (
-        <ReducedMotionVideo src={src} poster={poster} label={alt} width={width} height={height} />
+        <ReducedMotionVideo
+          src={src}
+          poster={poster}
+          label={alt}
+          width={width}
+          height={height}
+          controls={controls}
+          threshold={playThreshold}
+        />
       ) : video ? (
         <video
           src={src}
