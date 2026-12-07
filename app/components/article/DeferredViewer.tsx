@@ -1,6 +1,6 @@
 "use client"
 
-import { useState } from "react"
+import { useEffect, useRef, useState } from "react"
 
 export default function DeferredViewer({
   src,
@@ -17,35 +17,69 @@ export default function DeferredViewer({
   height?: number
   allow?: string
 }) {
-  const [loaded, setLoaded] = useState(false)
+  const frameRef = useRef<HTMLDivElement>(null)
+  const [shouldLoad, setShouldLoad] = useState(false)
+  const [ready, setReady] = useState(false)
+
+  useEffect(() => {
+    const node = frameRef.current
+    if (!node || shouldLoad) return
+
+    if (typeof IntersectionObserver === "undefined") {
+      setShouldLoad(true)
+      return
+    }
+
+    const observer = new IntersectionObserver(
+      (entries) => {
+        if (entries.some((entry) => entry.isIntersecting)) {
+          setShouldLoad(true)
+          observer.disconnect()
+        }
+      },
+      { rootMargin: "400px 0px", threshold: 0 }
+    )
+
+    observer.observe(node)
+    return () => observer.disconnect()
+  }, [shouldLoad])
+
+  const frameHeight = `min(70vh, ${height}px)`
 
   return (
     <figure className="article-figure">
-      <div className="overflow-hidden border border-[var(--color-line)] bg-[var(--color-canvas)]">
-        {loaded ? (
+      <div
+        ref={frameRef}
+        className="relative overflow-hidden border border-[var(--color-line)] bg-[var(--color-canvas)]"
+        style={{ minHeight: frameHeight }}
+      >
+        {shouldLoad ? (
           <iframe
             src={src}
             title={title}
-            loading="lazy"
             allow={allow}
             allowFullScreen
+            onLoad={() => setReady(true)}
             style={{
               display: "block",
               width: "100%",
-              height: `min(70vh, ${height}px)`,
+              height: frameHeight,
               border: 0,
             }}
           />
-        ) : (
-          <div className="flex flex-col items-start gap-4 px-5 py-8 sm:px-7">
-            <p className="max-w-[40rem] text-sm leading-relaxed text-[var(--color-muted)]">{title}</p>
-            <button
-              type="button"
-              onClick={() => setLoaded(true)}
-              className="inline-flex min-h-11 items-center border border-[var(--color-ink)] bg-[var(--color-ink)] px-4 py-2 text-sm font-medium text-white"
-            >
-              Load interactive viewer
-            </button>
+        ) : null}
+        {ready ? null : (
+          <div
+            className="absolute inset-0 flex items-center justify-center bg-[var(--color-canvas)]"
+            role="status"
+          >
+            <span className="inline-flex items-center gap-2 text-sm text-[var(--color-muted)]">
+              <span
+                aria-hidden="true"
+                className="inline-block h-3.5 w-3.5 animate-spin rounded-full border-2 border-[var(--color-line)] border-t-[var(--color-muted)]"
+              />
+              Loading viewer
+            </span>
           </div>
         )}
       </div>

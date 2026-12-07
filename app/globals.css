@@ -348,6 +348,21 @@ textarea:focus-visible {
   color: var(--color-accent-hover);
 }
 
+.article-body a.construction-project-link,
+.article-body a.construction-project-link:hover,
+.article-body a.construction-project-link:focus,
+.article-body a.construction-project-link:focus-visible,
+.article-body a.construction-project-link:visited,
+.article-body a.construction-project-link:active {
+  color: #ffffff;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.article-body a.construction-project-link:hover {
+  background-color: #2c3036;
+}
+
 .article-body table {
   width: 100%;
   margin: 1.15em 0;

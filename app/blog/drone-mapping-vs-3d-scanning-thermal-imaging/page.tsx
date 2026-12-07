@@ -331,7 +331,7 @@ export default function DroneMappingComparisonArticle() {
             href="https://www.spearatlas.com/share/qJUqJh_IesegjqS8DKhE9jeXYwG_v8WC1XuaHFDkdNg"
             target="_blank"
             rel="noreferrer"
-            className="mt-5 inline-flex min-h-11 items-center border border-[var(--color-ink)] bg-[var(--color-ink)] px-4 py-2 text-sm font-medium text-white"
+            className="construction-project-link mt-5 inline-flex min-h-11 items-center border border-[var(--color-ink)] bg-[var(--color-ink)] px-4 py-2 text-sm"
           >
             Explore Full Construction Mapping Project
           </a>
