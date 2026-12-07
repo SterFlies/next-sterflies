@@ -42,8 +42,11 @@ function categorySlug(category: ArticleCategory) {
 
 const categoryBySlug = new Map(articleCategories.map((category) => [categorySlug(category), category]))
 
-function visual(article: Article) {
-  return indexImages[article.slug] ?? { src: article.heroImage, alt: article.heroAlt }
+function visual(article: Article): { src: string; alt: string } | null {
+  const indexed = indexImages[article.slug]
+  if (indexed) return indexed
+  if (!article.heroImage) return null
+  return { src: article.heroImage, alt: article.heroAlt }
 }
 
 function cardText(article: Article) {
@@ -265,16 +268,18 @@ export default function BlogArchive() {
                     return (
                       <li key={article.slug} className="min-w-0">
                         <article className="flex h-full flex-col overflow-hidden rounded-[6px] border border-[var(--color-line)] bg-[var(--color-surface)] transition-colors hover:border-[var(--color-accent)]">
-                          <Link href={`/blog/${article.slug}`} className="block bg-[var(--color-canvas)]">
-                            <Image
-                              src={image.src}
-                              alt={image.alt}
-                              width={1400}
-                              height={875}
-                              sizes="(min-width: 1024px) 30vw, (min-width: 640px) 50vw, 100vw"
-                              className="aspect-[16/10] w-full object-cover"
-                            />
-                          </Link>
+                          {image ? (
+                            <Link href={`/blog/${article.slug}`} className="block bg-[var(--color-canvas)]">
+                              <Image
+                                src={image.src}
+                                alt={image.alt}
+                                width={1400}
+                                height={875}
+                                sizes="(min-width: 1024px) 30vw, (min-width: 640px) 50vw, 100vw"
+                                className="aspect-[16/10] w-full object-cover"
+                              />
+                            </Link>
+                          ) : null}
                           <div className="flex flex-1 flex-col p-4">
                             <p className="text-xs font-medium uppercase tracking-[0.12em] text-[var(--color-accent)]">
                               {article.category}
@@ -330,6 +335,7 @@ function FeaturedArticleGrid({ articles }: { articles: Article[] }) {
             return (
               <li key={article.slug} className="min-w-0">
                 <article className="flex h-full flex-col overflow-hidden rounded-[6px] border border-[var(--color-line)] bg-[var(--color-surface)]">
+                  {image ? (
                   <Link href={`/blog/${article.slug}`} className="block bg-[var(--color-canvas)]">
                     <Image
                       src={image.src}
@@ -341,6 +347,7 @@ function FeaturedArticleGrid({ articles }: { articles: Article[] }) {
                       className="aspect-[16/9] w-full object-cover"
                     />
                   </Link>
+                  ) : null}
                   <div className="flex flex-1 flex-col p-5 sm:p-6">
                     <p className="text-xs font-medium uppercase tracking-[0.14em] text-[var(--color-accent)]">
                       {article.category}
@@ -381,17 +388,19 @@ function FeaturedArticleLead({ article }: { article: Article }) {
     <section className="border-b border-[var(--color-line)]" aria-labelledby="featured-article">
       <SiteContainer className="py-8 md:py-10">
         <article className="grid overflow-hidden border border-[var(--color-line)] bg-[var(--color-surface)] lg:grid-cols-[minmax(0,1.4fr)_minmax(0,1fr)]">
-          <Link href={`/blog/${article.slug}`} className="block min-h-0 bg-[var(--color-canvas)]">
-            <Image
-              src={image.src}
-              alt={image.alt}
-              width={1400}
-              height={875}
-              priority
-              sizes="(min-width: 1024px) 58vw, 100vw"
-              className="aspect-[16/10] h-full w-full object-cover lg:aspect-auto lg:min-h-[22rem]"
-            />
-          </Link>
+          {image ? (
+            <Link href={`/blog/${article.slug}`} className="block min-h-0 bg-[var(--color-canvas)]">
+              <Image
+                src={image.src}
+                alt={image.alt}
+                width={1400}
+                height={875}
+                priority
+                sizes="(min-width: 1024px) 58vw, 100vw"
+                className="aspect-[16/10] h-full w-full object-cover lg:aspect-auto lg:min-h-[22rem]"
+              />
+            </Link>
+          ) : null}
           <div className="flex flex-col justify-center px-5 py-6 sm:px-7 sm:py-8 lg:px-8">
             <p className="text-xs font-medium uppercase tracking-[0.14em] text-[var(--color-accent)]">
               Featured Article

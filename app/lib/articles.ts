@@ -1,5 +1,5 @@
 import type { Metadata } from "next"
-import { cloudinaryUrl, siteConfig } from "@/app/config/site"
+import { cloudinaryUrl, defaultOgImage, siteConfig } from "@/app/config/site"
 
 export const articleCategories = [
   "Forensic Documentation",
@@ -25,7 +25,8 @@ export type Article = {
   publishedAt: string
   updatedAt?: string
   author: string
-  heroImage: string
+  /** Omitted until a final hero is supplied. Listing cards then render without an image. */
+  heroImage?: string
   heroAlt: string
   heroCaption?: string
   /** Shown in place of heroImage on the article page until a final image is supplied. */
@@ -45,6 +46,40 @@ export type Article = {
 }
 
 export const articles: Article[] = [
+  {
+    slug: "drone-mapping-vs-3d-scanning-thermal-imaging",
+    title: "Drone Mapping vs. 3D Scanning vs. Thermal Imaging: Choosing the Right Method",
+    seoTitle: "Drone Mapping vs. 3D Scanning vs. Thermal Imaging | SterFlies",
+    description:
+      "Compare drone mapping, 3D scanning, thermal imaging, and aerial photography through real project examples, interactive maps, and practical use cases.",
+    ogTitle: "Drone Mapping vs. 3D Scanning vs. Thermal Imaging",
+    ogDescription:
+      "Compare drone mapping, 3D scanning, thermal imaging, and aerial photography through real project examples, interactive maps, and practical use cases.",
+    excerpt:
+      "Compare 2D drone maps, 3D models, terrestrial scanning, thermal imaging, and aerial photography through real project examples and interactive site viewers.",
+    cardExcerpt:
+      "Compare 2D drone maps, 3D models, terrestrial scanning, thermal imaging, and aerial photography through real project examples and interactive site viewers.",
+    category: "Mapping & Photogrammetry",
+    publishedAt: "2026-12-04",
+    author: "Jerome Sterling",
+    heroImage: cloudinaryUrl(
+      "https://res.cloudinary.com/dzlmoyomq/image/upload/v1771948443/pix4d-drone-inspection-thermal-solar-panels-11_otoqbt.jpg",
+      1600
+    ),
+    heroAlt:
+      "Aerial photogrammetry model of a solar array, with green camera-position markers above the rows of modules.",
+    heroCaption:
+      "A reconstructed solar array with the camera positions from the mapping flight. The green markers show where photographs were taken. They are not temperature readings.",
+    readingTime: "16 min read",
+    relatedSlugs: [
+      "tracking-construction-progress-with-drone-mapping",
+      "3d_model",
+      "solar-thermal-anomalies-drone-based-pv-inspections",
+    ],
+    featured: false,
+    listed: true,
+    tier: "core",
+  },
   {
     slug: "mapping-chemical-exposure-locations-3d-reality-capture",
     title:
@@ -1246,12 +1281,14 @@ export function articleMetadata(slug: string): Metadata {
       publishedTime: article.publishedAt,
       modifiedTime: article.updatedAt,
       images: [
-        {
-          url: article.heroImage,
-          width: 1200,
-          height: 630,
-          alt: article.heroAlt,
-        },
+        article.heroImage
+          ? {
+              url: article.heroImage,
+              width: 1200,
+              height: 630,
+              alt: article.heroAlt,
+            }
+          : defaultOgImage,
       ],
     },
   }

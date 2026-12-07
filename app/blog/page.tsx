@@ -11,12 +11,14 @@ export const metadata = pageMetadata({
   description:
     "Technical articles on forensic mapping, reality capture, photogrammetry, thermal imaging, and site documentation for professional review.",
   path: "/blog",
-  image: {
-    url: featuredArticle.heroImage,
-    width: 1200,
-    height: 630,
-    alt: featuredArticle.heroAlt,
-  },
+  image: featuredArticle.heroImage
+    ? {
+        url: featuredArticle.heroImage,
+        width: 1200,
+        height: 630,
+        alt: featuredArticle.heroAlt,
+      }
+    : undefined,
 })
 
 export default function BlogPage() {

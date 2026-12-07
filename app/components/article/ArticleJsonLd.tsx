@@ -21,7 +21,7 @@ export default function ArticleJsonLd({
     "@type": "BlogPosting",
     headline: article.title,
     description: article.description,
-    image: [absoluteUrl(article.heroImage)],
+    ...(article.heroImage ? { image: [absoluteUrl(article.heroImage)] } : {}),
     datePublished: article.publishedAt,
     dateModified: article.updatedAt ?? article.publishedAt,
     author: {

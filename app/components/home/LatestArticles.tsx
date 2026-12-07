@@ -25,16 +25,18 @@ export default function LatestArticles() {
         </div>
 
         <article className="mt-10 grid items-center gap-6 border border-[var(--color-line)] bg-[var(--color-surface)] lg:grid-cols-[minmax(0,1.15fr)_minmax(0,0.85fr)]">
-          <Link href={`/blog/${featured.slug}`} className="block">
-            <Image
-              src={featured.heroImage}
-              alt={featured.heroAlt}
-              width={1400}
-              height={875}
-              sizes="(min-width: 1024px) 680px, 100vw"
-              className="aspect-[16/10] w-full object-cover object-[center_42%]"
-            />
-          </Link>
+          {featured.heroImage ? (
+            <Link href={`/blog/${featured.slug}`} className="block">
+              <Image
+                src={featured.heroImage}
+                alt={featured.heroAlt}
+                width={1400}
+                height={875}
+                sizes="(min-width: 1024px) 680px, 100vw"
+                className="aspect-[16/10] w-full object-cover object-[center_42%]"
+              />
+            </Link>
+          ) : null}
           <div className="px-5 py-5 sm:px-6 lg:py-8 lg:pr-8 lg:pl-2">
             <p className="text-xs font-medium uppercase tracking-[0.14em] text-[var(--color-accent)]">
               {featured.category}
@@ -62,15 +64,20 @@ export default function LatestArticles() {
         <ul className="mt-6 grid gap-px border border-[var(--color-line)] bg-[var(--color-line)] md:grid-cols-2">
           {supporting.map((article) => (
             <li key={article.slug} className="bg-[var(--color-surface)]">
-              <Link href={`/blog/${article.slug}`} className="grid h-full gap-4 p-4 hover:bg-[var(--color-canvas)] sm:grid-cols-[7.5rem_minmax(0,1fr)] sm:p-5">
-                <Image
-                  src={article.heroImage}
-                  alt=""
-                  width={800}
-                  height={500}
-                  sizes="(min-width: 640px) 120px, 100vw"
-                  className="aspect-[16/10] w-full object-cover sm:aspect-[4/3]"
-                />
+              <Link
+                href={`/blog/${article.slug}`}
+                className={`grid h-full gap-4 p-4 hover:bg-[var(--color-canvas)] sm:p-5 ${article.heroImage ? "sm:grid-cols-[7.5rem_minmax(0,1fr)]" : ""}`}
+              >
+                {article.heroImage ? (
+                  <Image
+                    src={article.heroImage}
+                    alt=""
+                    width={800}
+                    height={500}
+                    sizes="(min-width: 640px) 120px, 100vw"
+                    className="aspect-[16/10] w-full object-cover sm:aspect-[4/3]"
+                  />
+                ) : null}
                 <span className="min-w-0">
                   <span className="block text-xs font-medium uppercase tracking-[0.12em] text-[var(--color-muted)]">
                     {article.category}

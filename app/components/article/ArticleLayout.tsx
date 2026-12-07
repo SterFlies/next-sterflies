@@ -40,31 +40,33 @@ export default function ArticleLayout({
             <ArticleHeader article={article} />
           </div>
 
-          <figure className="article-figure-wide mt-8">
-            {article.heroPlaceholder ? (
-              <ArticleImagePlaceholder
-                label={article.heroPlaceholder.label}
-                detail={article.heroPlaceholder.detail}
-                alt={article.heroAlt}
-                bare
-              />
-            ) : (
-              <Image
-                src={article.heroImage}
-                alt={article.heroAlt}
-                width={1600}
-                height={1000}
-                priority
-                sizes="(min-width: 1024px) 896px, 100vw"
-                className="h-auto w-full object-cover"
-              />
-            )}
-            {article.heroCaption ? (
-              <figcaption className="article-caption">
-                {article.heroCaption}
-              </figcaption>
-            ) : null}
-          </figure>
+          {article.heroImage || article.heroPlaceholder ? (
+            <figure className="article-figure-wide mt-8">
+              {article.heroImage ? (
+                <Image
+                  src={article.heroImage}
+                  alt={article.heroAlt}
+                  width={1600}
+                  height={1000}
+                  priority
+                  sizes="(min-width: 1024px) 896px, 100vw"
+                  className="h-auto w-full object-cover"
+                />
+              ) : article.heroPlaceholder ? (
+                <ArticleImagePlaceholder
+                  label={article.heroPlaceholder.label}
+                  detail={article.heroPlaceholder.detail}
+                  alt={article.heroAlt}
+                  bare
+                />
+              ) : null}
+              {article.heroCaption ? (
+                <figcaption className="article-caption">
+                  {article.heroCaption}
+                </figcaption>
+              ) : null}
+            </figure>
+          ) : null}
 
           <div className="article-measure mt-10">
             <div className="article-body">{children}</div>
