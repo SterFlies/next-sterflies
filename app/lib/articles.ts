@@ -47,6 +47,38 @@ export type Article = {
 
 export const articles: Article[] = [
   {
+    slug: "workplace-incident-scene-documentation-before-cleanup",
+    title: "After a Workplace Incident: Documenting the Scene Before Cleanup",
+    seoTitle: "Workplace Incident Scene Documentation | SterFlies",
+    description:
+      "Learn how workplace incident scenes are documented before cleanup, including equipment positions, aerial mapping, photographs, digital records, and limitations.",
+    ogTitle: "Workplace Incident Scene Documentation",
+    ogDescription:
+      "Learn how workplace incident scenes are documented before cleanup, including equipment positions, aerial mapping, photographs, digital records, and limitations.",
+    excerpt:
+      "A practical look at documenting workplace incident scenes before conditions change, from equipment positions and ground details to aerial mapping and digital records.",
+    category: "Forensic Documentation",
+    publishedAt: "2026-12-11",
+    author: "Jerome Sterling",
+    heroImage: cloudinaryUrl(
+      "https://res.cloudinary.com/dzlmoyomq/image/upload/v1797007825/Drone_Survey_Over_Muddy_Construction_Site_cdazyx.png",
+      1600
+    ),
+    heroAlt:
+      "Illustrative aerial documentation of a disturbed construction site with damaged fencing, exposed soil, and a drone surveying the area.",
+    heroCaption:
+      "Illustrative construction site with disturbed soil, damaged temporary fencing, a concrete culvert section, and a drone over the work area. This is not a record of an actual SterFlies investigation.",
+    readingTime: "14 min read",
+    relatedSlugs: [
+      "why-site-conditions-should-be-documented-before-they-are-altered-blog",
+      "forensic-mapping-incident-investigations",
+      "drone-mapping-forensic-site-investigations",
+    ],
+    featured: false,
+    listed: true,
+    tier: "core",
+  },
+  {
     slug: "drone-mapping-vs-3d-scanning-thermal-imaging",
     title: "Drone Mapping vs. 3D Scanning vs. Thermal Imaging: Choosing the Right Method",
     seoTitle: "Drone Mapping vs. 3D Scanning vs. Thermal Imaging | SterFlies",
