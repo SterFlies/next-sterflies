@@ -440,6 +440,10 @@ textarea:focus-visible {
   color: var(--color-ink);
 }
 
+.article-caption-plain::before {
+  content: none;
+}
+
 .article-figure-row {
   display: grid;
   gap: 1.5rem;

@@ -61,9 +61,15 @@ export default function ArticleLayout({
                 />
               ) : null}
               {article.heroCaption ? (
-                <figcaption className="article-caption">
-                  {article.heroCaption}
-                </figcaption>
+                article.unnumberedHeroCaption ? (
+                  <p className="article-caption article-caption-plain">
+                    {article.heroCaption}
+                  </p>
+                ) : (
+                  <figcaption className="article-caption">
+                    {article.heroCaption}
+                  </figcaption>
+                )
               ) : null}
             </figure>
           ) : null}

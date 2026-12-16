@@ -29,6 +29,8 @@ export type Article = {
   heroImage?: string
   heroAlt: string
   heroCaption?: string
+  /** Show the hero caption without consuming a numbered figure. */
+  unnumberedHeroCaption?: boolean
   /** Shown in place of heroImage on the article page until a final image is supplied. */
   heroPlaceholder?: { label: string; detail: string }
   /** Document title when it should differ from the on-page headline. */
@@ -46,6 +48,41 @@ export type Article = {
 }
 
 export const articles: Article[] = [
+  {
+    slug: "how-to-identify-solar-pv-thermal-anomalies",
+    title: "How to Identify Thermal Anomalies in Solar PV Systems",
+    seoTitle: "How to Identify Thermal Anomalies in Solar PV Systems | SterFlies",
+    description:
+      "Learn how to identify solar PV thermal patterns, from cell hotspots and bypassed substrings to string and combiner anomalies, and what confirms each finding.",
+    ogTitle: "How to Identify Thermal Anomalies in Solar PV Systems",
+    ogDescription:
+      "Learn how to identify solar PV thermal patterns, from cell hotspots and bypassed substrings to string and combiner anomalies, and what confirms each finding.",
+    excerpt:
+      "Learn how to identify solar PV thermal patterns, from cell hotspots and bypassed substrings to string and combiner anomalies, and what confirms each finding.",
+    subtitle:
+      "A field guide to reading the shape, scale, and distribution of heat patterns across solar cells, modules, strings, and larger electrical groups.",
+    category: "Thermal Documentation",
+    publishedAt: "2026-12-16",
+    author: "Jerome Sterling",
+    heroImage: cloudinaryUrl(
+      "https://res.cloudinary.com/dzlmoyomq/image/upload/v1790270143/thermal_nocmwf.png",
+      1600
+    ),
+    heroAlt:
+      "Illustrative infrared view of a ground-mounted solar farm with an inset magnifying one warm area.",
+    heroCaption:
+      "Illustrative thermal overview of a ground-mounted PV array, with a detail view at module scale.",
+    unnumberedHeroCaption: true,
+    readingTime: "14 min read",
+    relatedSlugs: [
+      "thermal-reporting-standards-iec-62446-3",
+      "solar-thermal-anomalies-drone-based-pv-inspections",
+      "thermal-imaging-industrial-investigations",
+    ],
+    featured: false,
+    listed: true,
+    tier: "core",
+  },
   {
     slug: "workplace-incident-scene-documentation-before-cleanup",
     title: "After a Workplace Incident: Documenting the Scene Before Cleanup",

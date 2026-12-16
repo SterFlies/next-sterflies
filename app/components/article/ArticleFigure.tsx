@@ -17,7 +17,7 @@ export default function ArticleFigure({
 }: {
   src: string
   alt: string
-  caption?: string
+  caption?: React.ReactNode
   credit?: string
   priority?: boolean
   video?: boolean
