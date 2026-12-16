@@ -102,15 +102,15 @@ export const articles: Article[] = [
     publishedAt: "2026-12-13",
     author: "Jerome Sterling",
     heroImage: cloudinaryUrl(
-      "https://res.cloudinary.com/dzlmoyomq/image/upload/v1788279874/spearatlas_construction_progress_side_by_side_tsrpmi.png",
+      "https://res.cloudinary.com/dzlmoyomq/image/upload/v1786293865/Screenshot_2026-08-09_112812_h6sqk7.png",
       1600
     ),
     heroAlt:
-      "Side-by-side aerial construction orthomosaics displayed in SpearAtlas for comparing site conditions across mapping dates.",
+      "SpearAtlas mission hub for a demonstration project, with rooms for an orthomosaic, a 3D model, images, video, a linked virtual tour, and supporting files.",
     heroCaption:
-      "Side-by-side construction orthomosaics displayed through SpearAtlas. Comparing separate mapping records can help reviewers identify visible changes in site conditions and development activity.",
-    heroWidth: 4108,
-    heroHeight: 1090,
+      "SpearAtlas mission hub for a demonstration project. An orthomosaic, a 3D model, images, video, a linked virtual tour, and supporting files are organized as rooms in one project.",
+    heroWidth: 2085,
+    heroHeight: 1264,
     readingTime: "17 min read",
     relatedSlugs: [
       "tracking-construction-progress-with-drone-mapping",

@@ -132,8 +132,15 @@ export default function SpearAtlasDeliveryArticle() {
         The delivery question is what a reviewer can do with the finished map.
       </p>
       <p>
-        In the orthomosaic room, a hosted GeoTIFF can be reviewed at site scale and at the scale of a single pad. When the map is georeferenced, the room can report distance, area, and a coordinate for a chosen point. More than one map layer can be switched during review. The comparison at the top of this article is that kind of switch made visible: two construction orthomosaics of the same residential ground, side by side, with roads, houses, bare soil, and a pond available in both frames. Visible change is not a quantity. A grader may have moved soil. The pair of images does not, by itself, report how many cubic yards moved.
+        In the orthomosaic room, a hosted GeoTIFF can be reviewed at site scale and at the scale of a single pad. When the map is georeferenced, the room can report distance, area, and a coordinate for a chosen point. More than one map layer can be switched during review. The comparison below is that kind of switch made visible: two construction orthomosaics of the same residential ground, side by side, with roads, houses, bare soil, and a pond available in both frames. Visible change is not a quantity. A grader may have moved soil. The pair of images does not, by itself, report how many cubic yards moved.
       </p>
+      <ArticleFigure
+        src="https://res.cloudinary.com/dzlmoyomq/image/upload/v1788279874/spearatlas_construction_progress_side_by_side_tsrpmi.png"
+        alt="Side-by-side aerial construction orthomosaics displayed in SpearAtlas for comparing site conditions across mapping dates."
+        caption="Side-by-side construction orthomosaics displayed through SpearAtlas. Comparing separate mapping records can help reviewers identify visible changes in site conditions and development activity."
+        width={4108}
+        height={1090}
+      />
       <ArticleFigure
         src="https://res.cloudinary.com/dzlmoyomq/image/upload/v1788280891/Screenshot_2026-09-01_114112_y2aw1z.png"
         alt="SpearAtlas orthomosaic room showing a residential development with a control for two map layers and a date field."
