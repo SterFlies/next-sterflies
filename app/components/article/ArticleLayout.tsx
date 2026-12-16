@@ -23,7 +23,14 @@ export default function ArticleLayout({
   references?: { href: string; label: string }[]
   referencesTitle?: string
   wordCount?: number
-  cta?: { heading: string; body: string }
+  cta?: {
+    heading: string
+    body: string
+    href?: string
+    action?: string
+    secondaryHref?: string
+    secondaryAction?: string
+  }
 }) {
   const article = getArticle(slug)
   const practice = articlePractice(article)
@@ -46,11 +53,13 @@ export default function ArticleLayout({
                 <Image
                   src={article.heroImage}
                   alt={article.heroAlt}
-                  width={1600}
-                  height={1000}
+                  width={article.heroWidth ?? 1600}
+                  height={article.heroHeight ?? 1000}
                   priority
                   sizes="(min-width: 1024px) 896px, 100vw"
-                  className="h-auto w-full object-cover"
+                  className={
+                    article.heroWidth ? "h-auto w-full" : "h-auto w-full object-cover"
+                  }
                 />
               ) : article.heroPlaceholder ? (
                 <ArticleImagePlaceholder
@@ -80,7 +89,14 @@ export default function ArticleLayout({
               <ArticleReferences items={references} title={referencesTitle} />
             ) : null}
             <div className="article-no-print">
-              <ArticleCta heading={cta?.heading} body={cta?.body} />
+              <ArticleCta
+                heading={cta?.heading}
+                body={cta?.body}
+                href={cta?.href}
+                action={cta?.action}
+                secondaryHref={cta?.secondaryHref}
+                secondaryAction={cta?.secondaryAction}
+              />
             </div>
           </div>
         </div>

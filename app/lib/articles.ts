@@ -31,6 +31,9 @@ export type Article = {
   heroCaption?: string
   /** Show the hero caption without consuming a numbered figure. */
   unnumberedHeroCaption?: boolean
+  /** Intrinsic hero size. When set, the hero keeps this aspect ratio instead of a cropped 16:10 frame. */
+  heroWidth?: number
+  heroHeight?: number
   /** Shown in place of heroImage on the article page until a final image is supplied. */
   heroPlaceholder?: { label: string; detail: string }
   /** Document title when it should differ from the on-page headline. */
@@ -78,6 +81,41 @@ export const articles: Article[] = [
       "thermal-reporting-standards-iec-62446-3",
       "solar-thermal-anomalies-drone-based-pv-inspections",
       "thermal-imaging-industrial-investigations",
+    ],
+    featured: false,
+    listed: true,
+    tier: "core",
+  },
+  {
+    slug: "spearatlas-drone-mapping-project-delivery",
+    title:
+      "Introducing SpearAtlas: A Better Way to Share Drone Maps, 3D Models, and Reality Capture Projects",
+    seoTitle: "SpearAtlas: Drone Mapping & 3D Project Delivery | SterFlies",
+    description:
+      "Discover how SpearAtlas helps mapping professionals organize, view, annotate, and share drone maps, 3D models, point clouds, and project files.",
+    ogTitle: "SpearAtlas: Drone Mapping & 3D Project Delivery",
+    ogDescription:
+      "Discover how SpearAtlas helps mapping professionals organize, view, annotate, and share drone maps, 3D models, point clouds, and project files.",
+    excerpt:
+      "An in-depth look at SpearAtlas, a browser-based workspace for organizing and delivering orthomosaics, 3D models, point clouds, inspection imagery, and other reality-capture outputs.",
+    category: "Mapping & Photogrammetry",
+    publishedAt: "2026-12-13",
+    author: "Jerome Sterling",
+    heroImage: cloudinaryUrl(
+      "https://res.cloudinary.com/dzlmoyomq/image/upload/v1788279874/spearatlas_construction_progress_side_by_side_tsrpmi.png",
+      1600
+    ),
+    heroAlt:
+      "Side-by-side aerial construction orthomosaics displayed in SpearAtlas for comparing site conditions across mapping dates.",
+    heroCaption:
+      "Side-by-side construction orthomosaics displayed through SpearAtlas. Comparing separate mapping records can help reviewers identify visible changes in site conditions and development activity.",
+    heroWidth: 4108,
+    heroHeight: 1090,
+    readingTime: "17 min read",
+    relatedSlugs: [
+      "tracking-construction-progress-with-drone-mapping",
+      "3d_model",
+      "point-clouds-site-documentation",
     ],
     featured: false,
     listed: true,
